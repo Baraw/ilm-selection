@@ -3830,5 +3830,458 @@
     "practical": [
       "Hors ligne en partie"
     ]
+  },
+  {
+    "name": "Quran Mentor — Hifz du Coran",
+    "description": "Permet de noter ses révisions sur Apple Watch. En groupe privé, un enseignant attribue des passages et valide la récitation, avec suivi parental.",
+    "author": "Raoui-eddine YOUNES",
+    "domains": [
+      "Coran"
+    ],
+    "functions": [
+      "Révision",
+      "Mémorisation",
+      "Reconnaissance de récitation",
+      "Audio",
+      "Tafsīr",
+      "Traduction"
+    ],
+    "uses": [
+      "Révision"
+    ],
+    "audience": [],
+    "languages": [
+      "Arabe",
+      "Français"
+    ],
+    "platforms": [
+      "iOS"
+    ],
+    "access": "Gratuit",
+    "slug": "quran-mentor",
+    "level": "",
+    "ai": "Non évalué",
+    "reliability": "Non évalué",
+    "selected": false,
+    "reunion": [],
+    "keywords": [
+      "Apple Watch",
+      "révision au poignet",
+      "devoir de hifz",
+      "validation par enseignant",
+      "suivi parental"
+    ],
+    "collections": [],
+    "mainUrl": "https://apps.apple.com/fr/app/quran-mentor-hifz-du-coran/id6834481979",
+    "webUrl": "",
+    "androidUrl": "",
+    "iosUrl": "https://apps.apple.com/fr/app/quran-mentor-hifz-du-coran/id6834481979",
+    "localIcon": "assets/resource-icons/i-39024743ba.webp",
+    "details": "Récitez de mémoire : chaque mot reconnu s’allume, et l’application signale un oubli ou un verset sauté. On note aussi ses révisions sur Apple Watch. Dans un groupe privé, un enseignant donne des passages, valide la récitation et les parents suivent les progrès.",
+    "note": "iPhone seulement. Gratuit, sans publicité ni achat selon l’éditeur. La reconnaissance peut se tromper et ne remplace pas un enseignant.",
+    "practical": []
+  },
+  {
+    "name": "QuranicWords",
+    "description": "Explorer 3 833 lemmes avec fréquences, racines et gloses dont le français en JSON et CSV.",
+    "author": "DEANY BYTES",
+    "domains": [
+      "Coran",
+      "Arabe"
+    ],
+    "functions": [
+      "Racines",
+      "Vocabulaire",
+      "API / données"
+    ],
+    "uses": [
+      "Développement",
+      "Apprentissage"
+    ],
+    "audience": [
+      "Développeurs",
+      "Étudiants"
+    ],
+    "languages": [
+      "Français",
+      "Arabe",
+      "Anglais"
+    ],
+    "platforms": [
+      "GitHub",
+      "Android",
+      "PWA",
+      "Web"
+    ],
+    "access": "Open source",
+    "slug": "quranicwords",
+    "level": "",
+    "ai": "Non évalué",
+    "reliability": "Non évalué",
+    "selected": false,
+    "reunion": [],
+    "keywords": [
+      "JSON",
+      "CSV",
+      "lemmes",
+      "fréquences",
+      "lexique",
+      "français",
+      "gloses"
+    ],
+    "collections": [],
+    "mainUrl": "https://github.com/rmrashahriar/QuranicWords",
+    "webUrl": "https://deanybytes.github.io/QuranicWords/",
+    "androidUrl": "",
+    "iosUrl": "",
+    "localIcon": "assets/resource-icons/i-fcb56ada1e.webp",
+    "details": "Liste des 3 833 mots de base du Coran, avec leur racine, leur fréquence et leur sens en plusieurs langues, dont le français. On peut la parcourir en ligne ou télécharger les données pour une application.",
+    "note": "Code sous licence GPL-3.0. Les traductions mot à mot viennent d’un autre projet, sans licence claire : vérifiez les droits avant de les réutiliser.",
+    "practical": []
+  },
+  {
+    "name": "Open Mushaf Native",
+    "description": "Étudier un lecteur React Native paginé avec images, métadonnées JSON et cache hors ligne pour Ḥafṣ et Warsh.",
+    "author": "Adel Benyahia",
+    "domains": [
+      "Coran"
+    ],
+    "functions": [
+      "Lecture",
+      "Qirāʾāt"
+    ],
+    "uses": [
+      "Développement"
+    ],
+    "audience": [
+      "Développeurs"
+    ],
+    "languages": [
+      "Arabe"
+    ],
+    "platforms": [
+      "GitHub",
+      "Android",
+      "iOS",
+      "PWA"
+    ],
+    "access": "Open source",
+    "slug": "open-mushaf-native",
+    "level": "",
+    "ai": "Non évalué",
+    "reliability": "Non évalué",
+    "selected": false,
+    "reunion": [],
+    "keywords": [
+      "Expo",
+      "React Native",
+      "Warsh",
+      "Hafs",
+      "pagination"
+    ],
+    "collections": [],
+    "mainUrl": "https://github.com/adelpro/open-mushaf-native",
+    "webUrl": "https://www.quran.us.kg/",
+    "androidUrl": "https://play.google.com/store/apps/details?id=com.adelpro.openmushafnative",
+    "iosUrl": "https://apps.apple.com/us/app/open-mushaf/id6783070437",
+    "localIcon": "assets/resource-icons/i-e4450b477c.webp",
+    "details": "Lecteur de muṣḥaf page par page, en Ḥafṣ et en Warsh, disponible sur téléphone et dans le navigateur. Son code est public : un développeur peut l’étudier ou s’en servir comme base.",
+    "note": "Code sous licence MIT. Les polices et mises en page du Complexe du roi Fahd ont leurs propres conditions d’utilisation.",
+    "practical": [
+      "Hors ligne en partie"
+    ]
+  },
+  {
+    "name": "Madrasatuna — Hifz Tracker",
+    "description": "Suivre le nouveau passage par page et la révision par verset. Partager les notes de l’enseignant avec les parents.",
+    "author": "Madrasatuna",
+    "domains": [
+      "Coran"
+    ],
+    "functions": [
+      "Mémorisation",
+      "Révision"
+    ],
+    "uses": [
+      "Enseignement"
+    ],
+    "audience": [
+      "Enseignants"
+    ],
+    "languages": [
+      "Anglais"
+    ],
+    "platforms": [
+      "Web"
+    ],
+    "access": "Freemium",
+    "slug": "madrasatuna-hifz",
+    "level": "",
+    "ai": "Non évalué",
+    "reliability": "Non évalué",
+    "selected": false,
+    "reunion": [],
+    "keywords": [
+      "suivi enseignant",
+      "classe",
+      "hifz",
+      "parents",
+      "حفظ"
+    ],
+    "collections": [],
+    "mainUrl": "https://madrasatuna.com/hifz/",
+    "webUrl": "https://madrasatuna.com/hifz/",
+    "androidUrl": "",
+    "iosUrl": "",
+    "localIcon": "",
+    "details": "Outil de suivi du hifẓ pour les enseignants : nouveau passage page par page, révision verset par verset, notes partagées avec les parents. Des exercices d’écoute et de mémorisation complètent le suivi.",
+    "note": "En anglais. Une partie est gratuite. Abonnements affichés à partir de 9 $ par mois, 59 $ pour un enseignant.",
+    "practical": []
+  },
+  {
+    "name": "Quran Tools",
+    "description": "Cartes de vocabulaire mot à mot, recherche de versets similaires et création d’images de versets.",
+    "author": "Syed Raza",
+    "domains": [
+      "Coran"
+    ],
+    "functions": [
+      "Mot-à-mot",
+      "Vocabulaire",
+      "Mutashābihāt",
+      "Exercices & Quiz"
+    ],
+    "uses": [
+      "Apprentissage",
+      "Partage"
+    ],
+    "audience": [],
+    "languages": [
+      "Anglais",
+      "Arabe"
+    ],
+    "platforms": [
+      "Web",
+      "iOS"
+    ],
+    "access": "Gratuit",
+    "slug": "quran-tools",
+    "level": "",
+    "ai": "Non évalué",
+    "reliability": "Non évalué",
+    "selected": false,
+    "reunion": [],
+    "keywords": [
+      "flashcards",
+      "versets similaires",
+      "image de verset"
+    ],
+    "collections": [],
+    "mainUrl": "https://www.qurantools.com/",
+    "webUrl": "https://www.qurantools.com/",
+    "androidUrl": "",
+    "iosUrl": "https://apps.apple.com/us/app/quran-flashcards/id6737268834",
+    "localIcon": "assets/resource-icons/i-aea79b2a45.webp",
+    "details": "Trois outils pour travailler le Coran : cartes de vocabulaire mot à mot, recherche de versets qui se ressemblent et création d’images de versets à partager.",
+    "note": "En anglais. L’application est gratuite. Aucun tarif trouvé sur le site, qui ne précise pas ses conditions. Application mise à jour pour la dernière fois en 2024.",
+    "practical": []
+  },
+  {
+    "name": "Quran Lab",
+    "description": "Modèles d’IA de tajwīd exécutés sur l’appareil, avec SDK pour Android, iOS, macOS, Web, Windows et Linux.",
+    "author": "Quran Lab",
+    "domains": [
+      "Coran",
+      "IA",
+      "Outils"
+    ],
+    "functions": [
+      "Tajwīd",
+      "Reconnaissance de récitation",
+      "API / données"
+    ],
+    "uses": [
+      "Développement"
+    ],
+    "audience": [
+      "Développeurs"
+    ],
+    "languages": [
+      "Anglais"
+    ],
+    "platforms": [
+      "Web",
+      "GitHub"
+    ],
+    "access": "Gratuit",
+    "slug": "quran-lab",
+    "level": "",
+    "ai": "Principalement basé sur l’IA",
+    "reliability": "Non évalué",
+    "selected": false,
+    "reunion": [],
+    "keywords": [
+      "tajwid IA",
+      "SDK",
+      "waqf",
+      "développeurs"
+    ],
+    "collections": [],
+    "mainUrl": "https://quranlab.ai/",
+    "webUrl": "https://quranlab.ai/",
+    "androidUrl": "",
+    "iosUrl": "",
+    "localIcon": "assets/resource-icons/i-ae15578480.webp",
+    "details": "Modèles d’IA qui écoutent une récitation et repèrent des règles de tajwīd, directement sur l’appareil. Des outils prêts à intégrer sont fournis pour les téléphones, les ordinateurs et le Web.",
+    "note": "Destiné aux développeurs. Licence gratuite mais révocable, sans usage commercial pour certains modèles. L’IA peut se tromper : elle ne juge pas une récitation à la place d’un enseignant.",
+    "practical": []
+  },
+  {
+    "name": "Arabiyya — Arabic in 90 Days",
+    "description": "Leçons quotidiennes de 5 à 30 minutes pour l’arabe du Coran, du hadith et de la prière.",
+    "author": "Blooom FZE",
+    "domains": [
+      "Arabe"
+    ],
+    "functions": [
+      "Cours"
+    ],
+    "uses": [
+      "Apprentissage"
+    ],
+    "audience": [],
+    "languages": [
+      "Anglais",
+      "Arabe"
+    ],
+    "platforms": [
+      "iOS"
+    ],
+    "access": "Abonnement",
+    "slug": "arabiyya-90-jours",
+    "level": "",
+    "ai": "Non évalué",
+    "reliability": "Non évalué",
+    "selected": false,
+    "reunion": [],
+    "keywords": [
+      "arabe coranique",
+      "leçon quotidienne",
+      "90 jours",
+      "prière"
+    ],
+    "collections": [],
+    "mainUrl": "https://ilmpath.xyz/arabiyya",
+    "webUrl": "https://ilmpath.xyz/arabiyya",
+    "androidUrl": "",
+    "iosUrl": "https://apps.apple.com/us/app/arabiyya-arabic-in-90-days/id6843796463",
+    "localIcon": "assets/resource-icons/i-1d01c45c2d.webp",
+    "details": "Programme de leçons courtes, de 5 à 30 minutes par jour, pour comprendre l’arabe du Coran, du hadith et de la prière.",
+    "note": "En anglais, sur iPhone. Sept jours gratuits, puis 9,99 $ par mois ou 59,99 $ par an avec renouvellement automatique. Le résultat en 90 jours est une promesse de l’éditeur.",
+    "practical": []
+  },
+  {
+    "name": "Kavaid — dictionnaire arabe",
+    "description": "Dictionnaire arabe hors ligne avec racines, pluriels et conjugaison des verbes.",
+    "author": "Ebubekir Sıddık Kul",
+    "domains": [
+      "Arabe"
+    ],
+    "functions": [
+      "Dictionnaire",
+      "Racines",
+      "Conjugaison",
+      "Vocabulaire"
+    ],
+    "uses": [
+      "Étude personnelle",
+      "Apprentissage"
+    ],
+    "audience": [],
+    "languages": [
+      "Arabe",
+      "Anglais",
+      "Français",
+      "Autre"
+    ],
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "access": "Freemium",
+    "slug": "kavaid-dictionnaire-arabe",
+    "level": "",
+    "ai": "Fonction IA secondaire",
+    "reliability": "Non évalué",
+    "selected": false,
+    "reunion": [],
+    "keywords": [
+      "dictionnaire hors ligne",
+      "conjugaison",
+      "racines",
+      "pluriels",
+      "قاموس"
+    ],
+    "collections": [],
+    "mainUrl": "https://apps.apple.com/us/app/kavaid-arabic-dictionary/id6749201928",
+    "webUrl": "",
+    "androidUrl": "https://play.google.com/store/apps/details?id=com.onbir.kavaid",
+    "iosUrl": "https://apps.apple.com/us/app/kavaid-arabic-dictionary/id6749201928",
+    "localIcon": "assets/resource-icons/i-3ca158f494.webp",
+    "details": "Donne le sens d’un mot arabe avec sa racine, son pluriel et la conjugaison des verbes. Le dictionnaire se consulte hors ligne. Un traducteur et un assistant utilisant l’IA complètent l’application.",
+    "note": "L’interface existe en français, mais pas les définitions du dictionnaire. Version Premium payante. Vérifiez les réponses de l’assistant IA.",
+    "practical": [
+      "Hors ligne"
+    ]
+  },
+  {
+    "name": "Mutashabihat.com — 7 clés",
+    "description": "Guide de plus de 60 pages, test et exemples pour distinguer les versets similaires.",
+    "author": "El Badr Institute (Qari Ilyaas Badr)",
+    "domains": [
+      "Coran"
+    ],
+    "functions": [
+      "Mutashābihāt",
+      "Mémorisation",
+      "Révision",
+      "Exercices & Quiz"
+    ],
+    "uses": [
+      "Mémorisation",
+      "Révision"
+    ],
+    "audience": [],
+    "languages": [
+      "Anglais",
+      "Arabe"
+    ],
+    "platforms": [
+      "Web"
+    ],
+    "access": "Gratuit",
+    "slug": "mutashabihat-com",
+    "level": "",
+    "ai": "Non évalué",
+    "reliability": "Non évalué",
+    "selected": false,
+    "reunion": [],
+    "keywords": [
+      "versets similaires",
+      "متشابهات",
+      "hifz",
+      "murajaa",
+      "guide gratuit",
+      "PDF"
+    ],
+    "collections": [],
+    "mainUrl": "https://mutashabihat.com/",
+    "webUrl": "https://mutashabihat.com/",
+    "androidUrl": "",
+    "iosUrl": "",
+    "localIcon": "assets/resource-icons/i-0984133467.webp",
+    "details": "Présente sept méthodes pour ne plus confondre les versets qui se ressemblent, avec des exemples et un test. Un guide de plus de 60 pages complète le site.",
+    "note": "En anglais. Le guide PDF est gratuit, mais il est envoyé par courriel : un prénom et une adresse sont demandés.",
+    "practical": []
   }
 ]

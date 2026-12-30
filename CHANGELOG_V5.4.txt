@@ -15,5 +15,6 @@ V5.4 — 30 décembre 2026
 - Tablette : menu réduit aux icônes avec leur nom.
 - Grand écran : filtres affichés sur le côté avec le nombre de fiches, lignes plus compactes.
 - Accessibilité : boutons nommés, titres en vrais liens, retour du focus après fermeture. Contrôle axe-core sans défaut sur six écrans.
+- 76 fiches : neuf ajouts, tous « Non évalué ». Anciennes icônes à initiales retirées.
 - Filtre « Pratique » : hors ligne, hors ligne en partie, connexion requise, par juzʾ. Coché seulement si une source le montre.
 - Descriptions développées et notes désormais dans Notion, lues par l’export.
