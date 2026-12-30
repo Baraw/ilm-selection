@@ -155,3 +155,5 @@ mark{background:rgb(var(--mdui-color-secondary-container));color:rgb(var(--mdui-
 .toolbar{flex-wrap:wrap}.quick-filters{order:5;width:100%;margin-right:-14px}.quick-filter{min-height:40px}
 .home-copy p:not(.eyebrow){font-size:.88rem}
 }
+.detail-hero>div{min-width:0}.detail-title{overflow-wrap:anywhere}
+@media(max-width:380px){.detail-hero{gap:12px}.detail-hero .resource-icon{width:56px;height:56px}.detail-title{font-size:1.25rem}}
