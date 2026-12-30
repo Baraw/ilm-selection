@@ -54,7 +54,8 @@
     "iosUrl": "https://apps.apple.com/app/id1149785262",
     "localIcon": "assets/resource-icons/i-e30f82d496.webp",
     "details": "Réunit les neuf recueils de hadiths avec leurs commentaires. On cherche par mot, fragment, numéro ou chapitre, ou l’on parcourt un index thématique. L’application présente aussi les narrateurs, les chaînes, le takhrīj et le sens des mots rares. Notes et favoris.",
-    "note": "Les degrés d’authenticité affichés sont ceux de l’éditeur."
+    "note": "Les degrés d’authenticité affichés sont ceux de l’éditeur.",
+    "practical": []
   },
   {
     "name": "Al-Bāḥith al-Ḥadīthī — الباحث الحديثي",
@@ -109,7 +110,8 @@
     "iosUrl": "",
     "localIcon": "assets/resource-icons/i-3257d9c610.webp",
     "details": "Tapez un fragment de hadith : le service affiche les textes correspondants et les jugements de savants à leur sujet. La recherche interroge l’encyclopédie de Dorar al-Saniyyah.",
-    "note": "Interface et résultats en arabe."
+    "note": "Interface et résultats en arabe.",
+    "practical": []
   },
   {
     "name": "Al-Mawsūʿah al-Ḥadīthiyyah",
@@ -165,7 +167,10 @@
     "iosUrl": "https://apps.apple.com/us/app/id599410474",
     "localIcon": "assets/resource-icons/i-b0d59dd343.webp",
     "details": "Application de l’encyclopédie de hadiths de Dorar al-Saniyyah. Elle retrouve un hadith, ses variantes, ses références et les jugements rapportés. Les hadiths de Bukhārī et de Muslim se consultent aussi hors ligne, ainsi qu’une section de hadiths répandus jugés non valides.",
-    "note": ""
+    "note": "",
+    "practical": [
+      "Hors ligne en partie"
+    ]
   },
   {
     "name": "Al-Muqri — المقرئ",
@@ -228,7 +233,10 @@
     "iosUrl": "https://apps.apple.com/fr/app/%D8%A7%D9%84%D9%85%D9%82%D8%B1%D8%A6/id1450865704",
     "localIcon": "assets/resource-icons/i-3b9647a21a.webp",
     "details": "Choisissez un passage, un récitateur et un nombre de répétitions, puis récitez pendant la pause. Le texte suit la récitation mot à mot sur la page du muṣḥaf. Un appui long permet de répéter une partie de verset. Traductions en plusieurs langues.",
-    "note": "Les récitations enregistrées s’écoutent hors ligne."
+    "note": "Les récitations enregistrées s’écoutent hors ligne.",
+    "practical": [
+      "Hors ligne en partie"
+    ]
   },
   {
     "name": "Alim.org — Quran",
@@ -284,7 +292,10 @@
     "iosUrl": "",
     "localIcon": "assets/resource-icons/i-819d2942df.webp",
     "details": "Le Coran se parcourt par sourate, juzʾ, ḥizb ou ordre de révélation, en lecture simple ou en page de muṣḥaf. Le site ajoute l’écoute, la traduction anglaise et des commentaires.",
-    "note": "Site en anglais."
+    "note": "Site en anglais.",
+    "practical": [
+      "Par juzʾ"
+    ]
   },
   {
     "name": "Almaany — arabe-arabe",
@@ -332,7 +343,8 @@
     "iosUrl": "https://apps.apple.com/us/app/id952606463",
     "localIcon": "assets/resource-icons/i-bc51e87956.webp",
     "details": "Donne le sens d’un mot arabe d’après plusieurs dictionnaires, avec des exemples d’emploi, des synonymes, des antonymes et la prononciation audio. L’historique garde les mots déjà cherchés.",
-    "note": "Interface en arabe."
+    "note": "Interface en arabe.",
+    "practical": []
   },
   {
     "name": "Almaany — conjugueur arabe",
@@ -377,7 +389,8 @@
     "iosUrl": "",
     "localIcon": "assets/resource-icons/i-bfd643da3d.webp",
     "details": "Page du site Almaany consacrée à la conjugaison des verbes arabes : on y consulte les formes conjuguées d’un verbe.",
-    "note": "Interface en arabe. Prix et limites non renseignés."
+    "note": "Interface en arabe. Prix et limites non renseignés.",
+    "practical": []
   },
   {
     "name": "Almaany — dictionnaire arabe-français",
@@ -428,7 +441,10 @@
     "iosUrl": "https://apps.apple.com/fr/app/id955489934",
     "localIcon": "assets/resource-icons/i-b78cf0b5dc.webp",
     "details": "Dictionnaire dans les deux sens, arabe–français et français–arabe. L’éditeur annonce plus de 70 000 entrées et 45 000 phrases d’exemple, avec voyelles, synonymes, mots de même racine et prononciation. On peut chercher sans accents ni voyelles arabes.",
-    "note": "L’application fonctionne hors ligne. Une version payante sans publicité existe."
+    "note": "L’application fonctionne hors ligne. Une version payante sans publicité existe.",
+    "practical": [
+      "Hors ligne"
+    ]
   },
   {
     "name": "Almaany — recherche coranique",
@@ -479,7 +495,8 @@
     "iosUrl": "",
     "localIcon": "assets/resource-icons/i-38399f5a76.webp",
     "details": "Page du site Almaany pour chercher un mot du Coran et consulter sa signification.",
-    "note": "Interface en arabe. Prix et limites non renseignés."
+    "note": "Interface en arabe. Prix et limites non renseignés.",
+    "practical": []
   },
   {
     "name": "Almaany — synonymes et antonymes",
@@ -526,7 +543,8 @@
     "iosUrl": "",
     "localIcon": "assets/resource-icons/i-bfe69a0eec.webp",
     "details": "Application Android simple pour trouver les synonymes et les antonymes d’un mot arabe, utile pour enrichir son vocabulaire ou un texte.",
-    "note": "Contient de la publicité."
+    "note": "Contient de la publicité.",
+    "practical": []
   },
   {
     "name": "AlQuran Cloud API",
@@ -582,7 +600,10 @@
     "iosUrl": "",
     "localIcon": "assets/resource-icons/i-58b55b28cf.webp",
     "details": "Interface de programmation pour intégrer le Coran dans un site ou une application : éditions, sourates, juzʾ, versets, recherche, audio et images. Des traductions sont proposées, dont celle de Muhammad Hamidullah en français.",
-    "note": "Destiné aux développeurs. Documentation en anglais."
+    "note": "Destiné aux développeurs. Documentation en anglais.",
+    "practical": [
+      "Par juzʾ"
+    ]
   },
   {
     "name": "Asim Iqbal 2nd — Islamic & Arabic projects",
@@ -632,7 +653,8 @@
     "iosUrl": "",
     "localIcon": "assets/resource-icons/i-cff71b307f.webp",
     "details": "Page d’accueil des projets d’Asim Iqbal : analyse du Coran, apprentissage de l’arabe, hadith, clavier arabe et notes de recherche. Elle sert de point d’entrée vers ses différents sites.",
-    "note": "En anglais. L’auteur publie désormais surtout sur Patreon."
+    "note": "En anglais. L’auteur publie désormais surtout sur Patreon.",
+    "practical": []
   },
   {
     "name": "Aswāṭ al-Qurrāʾ",
@@ -694,7 +716,11 @@
     "iosUrl": "https://apps.apple.com/fr/app/aswaatul-qurraa-quran-audio/id6821480229",
     "localIcon": "assets/resource-icons/i-00b076065e.webp",
     "details": "Bibliothèque audio de plus de 190 récitateurs, dont beaucoup d’Afrique du Sud. On écoute par sourate, juzʾ, quart ou page, y compris pour le muṣḥaf 13 lignes. Le site propose aussi un moteur de versets similaires et des supports de mémorisation.",
-    "note": "Écoute hors ligne après téléchargement. Annoncé sans publicité ni compte."
+    "note": "Écoute hors ligne après téléchargement. Annoncé sans publicité ni compte.",
+    "practical": [
+      "Hors ligne en partie",
+      "Par juzʾ"
+    ]
   },
   {
     "name": "Baheth",
@@ -745,7 +771,8 @@
     "iosUrl": "",
     "localIcon": "",
     "details": "Cherche un mot arabe dans plusieurs grands dictionnaires classiques à la fois et affiche leurs définitions.",
-    "note": "Site en arabe. Son certificat de sécurité n’a pas pu être vérifié lors du contrôle du 30 décembre 2026."
+    "note": "Site en arabe. Son certificat de sécurité n’a pas pu être vérifié lors du contrôle du 30 décembre 2026.",
+    "practical": []
   },
   {
     "name": "Conjugueur arabe — EducApp",
@@ -790,7 +817,8 @@
     "iosUrl": "",
     "localIcon": "assets/resource-icons/i-adfc3c4d2a.webp",
     "details": "Conjugue les verbes arabes les plus courants à l’actif et au passif, avec des informations sur chaque verbe. Pratique pour vérifier une forme rapidement.",
-    "note": "Contient de la publicité."
+    "note": "Contient de la publicité.",
+    "practical": []
   },
   {
     "name": "eMadrasa — Dars Niẓāmī",
@@ -844,7 +872,10 @@
     "iosUrl": "",
     "localIcon": "assets/resource-icons/i-e001a834d5.webp",
     "details": "Large choix de livres du Dars Niẓāmī classés par année, avec leurs commentaires, des dictionnaires et des revues en ourdou et en arabe. Les livres se lisent dans un lecteur PDF intégré.",
-    "note": "Lecture en ligne, ou hors ligne après téléchargement."
+    "note": "Lecture en ligne, ou hors ligne après téléchargement.",
+    "practical": [
+      "Hors ligne en partie"
+    ]
   },
   {
     "name": "Quranic — Learn Quran & Arabic",
@@ -912,7 +943,10 @@
     "iosUrl": "https://apps.apple.com/fr/app/quranic-quran-arabic-learning/id1381145375",
     "localIcon": "assets/resource-icons/i-579a02fec2.webp",
     "details": "Leçons courtes pour comprendre l’arabe du Coran à partir de ses récits : vocabulaire, grammaire et exercices, avec répétition espacée. Un lecteur du Coran est intégré.",
-    "note": "Certaines fonctions sont payantes. Accès hors ligne annoncé par l’éditeur."
+    "note": "Certaines fonctions sont payantes. Accès hors ligne annoncé par l’éditeur.",
+    "practical": [
+      "Hors ligne"
+    ]
   },
   {
     "name": "Ghareeb",
@@ -970,7 +1004,8 @@
     "iosUrl": "https://apps.apple.com/app/id1532650613",
     "localIcon": "assets/resource-icons/i-4e3e31cece.webp",
     "details": "Plus de 6 000 questions pour apprendre le sens des mots du Coran. Rappels quotidiens, points et niveaux aident à tenir le rythme. De courtes vidéos expliquent le sens de certains passages.",
-    "note": "En arabe. Version iOS mise à jour pour la dernière fois en 2021."
+    "note": "En arabe. Version iOS mise à jour pour la dernière fois en 2021.",
+    "practical": []
   },
   {
     "name": "IslamAwakened — Quran Root Index",
@@ -1027,7 +1062,8 @@
     "iosUrl": "",
     "localIcon": "",
     "details": "Index des racines arabes du Coran. Chaque racine mène à ses mots dérivés et aux versets où ils apparaissent.",
-    "note": "Site en anglais. L’auteur n’est pas identifié."
+    "note": "Site en anglais. L’auteur n’est pas identifié.",
+    "practical": []
   },
   {
     "name": "IslamiCity Quran Search",
@@ -1092,7 +1128,8 @@
     "iosUrl": "",
     "localIcon": "assets/resource-icons/i-ab386b28da.webp",
     "details": "Cherche dans le Coran par mot, expression, thème, référence ou racine, en arabe, en phonétique ou dans une traduction, dont le français. On peut aussi classer les versets avec ses propres étiquettes.",
-    "note": "Interface en anglais, avec des contenus sponsorisés."
+    "note": "Interface en anglais, avec des contenus sponsorisés.",
+    "practical": []
   },
   {
     "name": "Iʿrāb al-Qurʾān al-Karīm",
@@ -1146,7 +1183,10 @@
     "iosUrl": "",
     "localIcon": "assets/resource-icons/i-af21853194.webp",
     "details": "Analyse grammaticale complète du Coran, verset par verset. On accède à un verset par l’index ou la recherche, puis on ajoute notes, repères et favoris.",
-    "note": "Fonctionne hors ligne. Contient de la publicité. En arabe."
+    "note": "Fonctionne hors ligne. Contient de la publicité. En arabe.",
+    "practical": [
+      "Hors ligne"
+    ]
   },
   {
     "name": "Kalimah",
@@ -1197,7 +1237,8 @@
     "iosUrl": "",
     "localIcon": "assets/resource-icons/i-83a1f1559f.webp",
     "details": "Cartes de révision pour apprendre le vocabulaire du Coran et tester ce que l’on a retenu.",
-    "note": "En arabe."
+    "note": "En arabe.",
+    "practical": []
   },
   {
     "name": "Al-Kashshāf — المكتبة القرآنية",
@@ -1259,7 +1300,8 @@
     "iosUrl": "https://apps.apple.com/us/app/%D8%A7%D9%84%D9%83%D8%B4%D8%A7%D9%81-%D8%A7%D9%84%D9%85%D9%83%D8%AA%D8%A8%D8%A9-%D8%A7%D9%84%D9%82%D8%B1%D8%A2%D9%86%D9%8A%D8%A9/id1338251396",
     "localIcon": "assets/resource-icons/i-3dde78171c.webp",
     "details": "Plus de 50 ouvrages, soit 490 volumes, autour du Coran : tafsīrs, sens des mots, iʿrāb, règles juridiques, causes de révélation et sciences du Coran. La pagination correspond à l’édition imprimée, ce qui aide à citer. Recherche filtrée, signets et notes.",
-    "note": "En arabe. Version iOS mise à jour pour la dernière fois en 2020."
+    "note": "En arabe. Version iOS mise à jour pour la dernière fois en 2020.",
+    "practical": []
   },
   {
     "name": "Le Noble Coran",
@@ -1310,7 +1352,8 @@
     "iosUrl": "",
     "localIcon": "assets/resource-icons/i-4db904475d.webp",
     "details": "Compare plus de 40 traductions françaises du Coran à côté du texte arabe, pour voir comment un même verset a été rendu.",
-    "note": "Les traductions n’ont pas été évaluées une à une."
+    "note": "Les traductions n’ont pas été évaluées une à une.",
+    "practical": []
   },
   {
     "name": "Madrasah Teacher — Tas-heel Series",
@@ -1364,7 +1407,8 @@
     "iosUrl": "",
     "localIcon": "assets/resource-icons/i-5737d9c990.webp",
     "details": "Regroupe en PDF les manuels de la série sud-africaine Tas-heel, classés de la 1re à la 12e année. Un volume séparé couvre le fiqh shāfiʿite.",
-    "note": "Manuels en anglais."
+    "note": "Manuels en anglais.",
+    "practical": []
   },
   {
     "name": "Maktab — Islamic Library",
@@ -1416,7 +1460,10 @@
     "iosUrl": "",
     "localIcon": "assets/resource-icons/i-3afb517122.webp",
     "details": "Donne accès aux livres de Shamela : plus de 8 000 ouvrages et 3 000 auteurs selon l’éditeur. Recherche dans les titres, les auteurs et les textes, notes, signets et mode nuit. Des contenus audio et vidéo complètent la bibliothèque.",
-    "note": "Contient de la publicité et des achats intégrés."
+    "note": "Contient de la publicité et des achats intégrés.",
+    "practical": [
+      "Hors ligne en partie"
+    ]
   },
   {
     "name": "MemoQuran",
@@ -1474,7 +1521,10 @@
     "iosUrl": "",
     "localIcon": "assets/resource-icons/i-71cdae5107.webp",
     "details": "Affiche une ligne au hasard dans la sourate, le juzʾ ou les pages choisis : à vous de réciter la suite, puis de vérifier. Fonctionne sur le muṣḥaf 13 lignes, avec un choix de vitesse et un mode plein écran.",
-    "note": "Affichage en français, anglais et arabe."
+    "note": "Affichage en français, anglais et arabe.",
+    "practical": [
+      "Par juzʾ"
+    ]
   },
   {
     "name": "Muhaffidh",
@@ -1538,7 +1588,10 @@
     "iosUrl": "https://apps.apple.com/sa/app/id6642706361",
     "localIcon": "assets/resource-icons/i-1a4029737c.webp",
     "details": "Les mots de la page sont masqués. Vous récitez de mémoire et ne dévoilez que ce qu’il faut pour vérifier. On peut marquer ses points faibles en couleur, régler un affichage automatique et choisir entre trois éditions du muṣḥaf selon Ḥafṣ.",
-    "note": "Le suivi de la récitation au micro est expérimental."
+    "note": "Le suivi de la récitation au micro est expérimental.",
+    "practical": [
+      "Par juzʾ"
+    ]
   },
   {
     "name": "Mutoon.one — Sunan",
@@ -1587,7 +1640,8 @@
     "iosUrl": "",
     "localIcon": "assets/resource-icons/i-bf234b5edd.webp",
     "details": "Écoute de Bukhārī, Muslim, Abū Dāwūd, Tirmidhī, Nasāʾī et Ibn Mājah, avec réglage de la vitesse.",
-    "note": "En arabe."
+    "note": "En arabe.",
+    "practical": []
   },
   {
     "name": "Nuqayah",
@@ -1641,7 +1695,8 @@
     "iosUrl": "",
     "localIcon": "assets/resource-icons/i-819a711843.webp",
     "details": "Portail de l’équipe qui développe Tafsir.app, Turath, Al-Muqri, Qari et d’autres projets. Il présente plus de 19 outils pour le Coran, la Sunnah, le tafsīr et les livres classiques.",
-    "note": "Annoncé gratuit et sans publicité. Site surtout en arabe."
+    "note": "Annoncé gratuit et sans publicité. Site surtout en arabe.",
+    "practical": []
   },
   {
     "name": "OnlineQuran.io",
@@ -1688,7 +1743,8 @@
     "iosUrl": "",
     "localIcon": "assets/resource-icons/i-317f40038c.webp",
     "details": "Lit et fait écouter le Coran sourate par sourate, avec des traductions en anglais, ourdou, persan, turc et d’autres langues.",
-    "note": "L’auteur et l’origine des traductions ne sont pas identifiés."
+    "note": "L’auteur et l’origine des traductions ne sont pas identifiés.",
+    "practical": []
   },
   {
     "name": "OpenIslam — Root Words",
@@ -1743,7 +1799,8 @@
     "iosUrl": "",
     "localIcon": "",
     "details": "Liste alphabétique des racines du Coran. Chaque racine ouvre ses formes dérivées et les versets où elle apparaît.",
-    "note": "L’auteur n’est pas identifié. Page publiée en 2009."
+    "note": "L’auteur n’est pas identifié. Page publiée en 2009.",
+    "practical": []
   },
   {
     "name": "QamarApps — Quran 13 Line",
@@ -1805,7 +1862,10 @@
     "iosUrl": "https://apps.apple.com/us/app/quran-13-line/id885800827",
     "localIcon": "assets/resource-icons/i-3fad223f21.webp",
     "details": "Muṣḥaf en écriture indo-pakistanaise de 13 lignes, avec couleurs de tajwīd. Un appui long sur un verset permet de l’écouter, de le répéter, de le traduire ou d’y placer un signet.",
-    "note": "La récitation d’Abdullah Basfar est incluse. Les autres récitateurs et certaines traductions, dont le français, sont payants. Version iOS de 2018."
+    "note": "La récitation d’Abdullah Basfar est incluse. Les autres récitateurs et certaines traductions, dont le français, sont payants. Version iOS de 2018.",
+    "practical": [
+      "Par juzʾ"
+    ]
   },
   {
     "name": "Qari.app",
@@ -1861,7 +1921,10 @@
     "iosUrl": "https://apps.apple.com/us/app/qari-quran-audio/id6806778223",
     "localIcon": "assets/resource-icons/i-28364444cf.webp",
     "details": "Lecteur audio simple avec plus de 100 récitateurs. Recherche de sourate, répétition, minuterie de sommeil, reprise de l’écoute et téléchargement.",
-    "note": "Sans compte ni publicité selon l’éditeur. Certains enregistrements manquent dans certaines collections."
+    "note": "Sans compte ni publicité selon l’éditeur. Certains enregistrements manquent dans certaines collections.",
+    "practical": [
+      "Hors ligne en partie"
+    ]
   },
   {
     "name": "Quraan.io — Group Khatam Tracker",
@@ -1913,7 +1976,10 @@
     "iosUrl": "https://apps.apple.com/fr/app/group-khatam-tracker/id1559596288",
     "localIcon": "assets/resource-icons/i-b87a8e7e9e.webp",
     "details": "Crée un khatm collectif avec une intention, puis partagez-le : chacun choisit un juzʾ et le marque comme lu. L’application gère aussi des tasbīḥ collectifs et des groupes.",
-    "note": "En anglais. Version iOS mise à jour pour la dernière fois en 2021."
+    "note": "En anglais. Version iOS mise à jour pour la dernière fois en 2021.",
+    "practical": [
+      "Par juzʾ"
+    ]
   },
   {
     "name": "Quran Academy",
@@ -1972,7 +2038,8 @@
     "iosUrl": "https://apps.apple.com/fr/app/quran-companion-memorize-quran/id1111843462",
     "localIcon": "assets/resource-icons/i-7d1a5fdf3c.webp",
     "details": "Présente plusieurs applications pour lire, étudier et mémoriser le Coran. Quran Companion mise sur le jeu, les objectifs et le partage entre amis pour garder une habitude.",
-    "note": "En anglais. La version iOS de Quran Companion date de 2018 et reste à tester."
+    "note": "En anglais. La version iOS de Quran Companion date de 2018 et reste à tester.",
+    "practical": []
   },
   {
     "name": "Quran Ayat Navigator — Revive Arabic",
@@ -2033,7 +2100,8 @@
     "iosUrl": "",
     "localIcon": "assets/resource-icons/i-66b584af31.webp",
     "details": "À partir d’un verset, ouvre plusieurs analyses mot à mot : ṣarf, iʿrāb et grammaire. Utile pour comparer les sources sans refaire la recherche.",
-    "note": "Page en anglais."
+    "note": "Page en anglais.",
+    "practical": []
   },
   {
     "name": "Quran Central",
@@ -2093,7 +2161,10 @@
     "iosUrl": "",
     "localIcon": "assets/resource-icons/i-de42435deb.webp",
     "details": "Écoute et lecture du Coran avec plus de 550 récitateurs, en Ḥafṣ et dans d’autres lectures. Traduction et translittération anglaises, répétition de versets, favoris et minuterie.",
-    "note": "Annoncé sans publicité. Écoute hors ligne possible."
+    "note": "Annoncé sans publicité. Écoute hors ligne possible.",
+    "practical": [
+      "Hors ligne en partie"
+    ]
   },
   {
     "name": "Quran Clip Helper",
@@ -2145,7 +2216,8 @@
     "iosUrl": "",
     "localIcon": "assets/resource-icons/i-ebb4302e39.webp",
     "details": "Outils en ligne pour créer des vidéos coraniques : détection automatique des versets, polices arabes, traductions et nettoyage du son.",
-    "note": "Utilise l’IA : vérifiez le texte et le découpage des versets avant de publier. Quotas non connus."
+    "note": "Utilise l’IA : vérifiez le texte et le découpage des versets avant de publier. Quotas non connus.",
+    "practical": []
   },
   {
     "name": "Quran Journey",
@@ -2193,7 +2265,8 @@
     "iosUrl": "",
     "localIcon": "assets/resource-icons/i-3c92fdacab.webp",
     "details": "Accompagne une lecture régulière du Coran, avec apprentissage et suivi de sa progression.",
-    "note": "En anglais. Seule la version Web est proposée ici. Prix non renseigné."
+    "note": "En anglais. Seule la version Web est proposée ici. Prix non renseigné.",
+    "practical": []
   },
   {
     "name": "Quran Morphology",
@@ -2250,7 +2323,8 @@
     "iosUrl": "",
     "localIcon": "assets/resource-icons/i-8f0d8e05c0.webp",
     "details": "Explore les racines, les lemmes et la grammaire du Coran. Le site repère aussi les versets proches et les expressions répétées, et propose des regroupements par thème.",
-    "note": "En anglais. L’auteur n’est pas identifié."
+    "note": "En anglais. L’auteur n’est pas identifié.",
+    "practical": []
   },
   {
     "name": "quran.re",
@@ -2317,7 +2391,8 @@
     "iosUrl": "",
     "localIcon": "assets/resource-icons/i-e1c1562605.webp",
     "details": "Coran en muṣḥaf de 13 et 15 lignes, avec audio et répétition verset par verset, traduction, mémorisation et quiz. Trois versions : une interface épurée pour lire, une version interactive et Tadabbur pour étudier chaque mot.",
-    "note": "Gratuit et sans publicité selon l’éditeur, en huit langues."
+    "note": "Gratuit et sans publicité selon l’éditeur, en huit langues.",
+    "practical": []
   },
   {
     "name": "QuranFan",
@@ -2363,7 +2438,8 @@
     "iosUrl": "",
     "localIcon": "assets/resource-icons/i-93651ae6c1.webp",
     "details": "Choisissez une émotion ou une situation : le site propose un verset en rapport. Il indique aussi combien de fois un mot apparaît dans le Coran.",
-    "note": "En anglais. Le lien entre émotions et versets est un choix du site, sans relecture connue."
+    "note": "En anglais. Le lien entre émotions et versets est un choix du site, sans relecture connue.",
+    "practical": []
   },
   {
     "name": "Quranic Arabic Corpus",
@@ -2432,7 +2508,8 @@
     "iosUrl": "",
     "localIcon": "assets/resource-icons/i-0859514f16.webp",
     "details": "Analyse chaque mot du Coran : forme, grammaire et place dans la phrase, avec des schémas de dépendance. Le site comprend aussi un dictionnaire par racine, une traduction anglaise et une carte des concepts.",
-    "note": "En anglais. Les données se téléchargent après saisie d’un courriel."
+    "note": "En anglais. Les données se téléchargent après saisie d’un courriel.",
+    "practical": []
   },
   {
     "name": "Quranic Root Dictionary — PDF",
@@ -2491,7 +2568,8 @@
     "iosUrl": "",
     "localIcon": "",
     "details": "Document PDF de plus de 500 pages qui classe les racines du Coran par ordre alphabétique, avec sens, formes dérivées et références. Un index grammatical ouvre le document.",
-    "note": "En anglais, avec translittération. Il reprend le contenu de StudyQuran.org."
+    "note": "En anglais, avec translittération. Il reprend le contenu de StudyQuran.org.",
+    "practical": []
   },
   {
     "name": "QuranicAudio",
@@ -2542,7 +2620,8 @@
     "iosUrl": "",
     "localIcon": "assets/resource-icons/i-1625ee154e.webp",
     "details": "Récitations du Coran à écouter ou à télécharger, classées par récitateur. Des rubriques séparées regroupent les tarāwīḥ des deux mosquées sacrées, les lectures autres que Ḥafṣ et les récitations avec traduction.",
-    "note": "Interface en anglais."
+    "note": "Interface en anglais.",
+    "practical": []
   },
   {
     "name": "QuranWBW",
@@ -2616,7 +2695,8 @@
     "iosUrl": "",
     "localIcon": "assets/resource-icons/i-b1c82e0bf5.webp",
     "details": "Affiche sous chaque mot du Coran sa traduction et sa translittération, avec audio, tajwīd, racine et morphologie. Les traductions couvrent de nombreuses langues, dont le français.",
-    "note": ""
+    "note": "",
+    "practical": []
   },
   {
     "name": "Roots of Quran",
@@ -2670,7 +2750,8 @@
     "iosUrl": "",
     "localIcon": "",
     "details": "Affiche les mots de chaque verset avec leur racine. Un clic sur la racine ouvre la page correspondante d’un dictionnaire arabe–anglais.",
-    "note": "En anglais. Traduction d’Imtiaz Ahmad Khan, non évaluée ici."
+    "note": "En anglais. Traduction d’Imtiaz Ahmad Khan, non évaluée ici.",
+    "practical": []
   },
   {
     "name": "Sunnah.com",
@@ -2731,7 +2812,8 @@
     "iosUrl": "",
     "localIcon": "assets/resource-icons/i-4a3bcd94a2.webp",
     "details": "Grands recueils de hadiths en arabe, avec traduction anglaise et d’autres langues pour une partie des textes. Le moteur accepte les expressions exactes, les mots approchants et les recherches combinées.",
-    "note": "L’accès développeur demande une clé et couvre une partie du corpus."
+    "note": "L’accès développeur demande une clé et couvre une partie du corpus.",
+    "practical": []
   },
   {
     "name": "Surah App",
@@ -2804,7 +2886,11 @@
     "iosUrl": "https://apps.apple.com/sa/app/surah-quran-with-tafsir/id1615829761",
     "localIcon": "assets/resource-icons/i-aa76844569.webp",
     "details": "Lecture du Coran, tafsīr, sens des mots et causes de révélation, avec plus de 60 récitateurs. On peut créer un plan de mémorisation, se tester et chercher par mot ou à la voix.",
-    "note": "Lecture hors ligne et absence de publicité annoncées par l’éditeur."
+    "note": "Lecture hors ligne et absence de publicité annoncées par l’éditeur.",
+    "practical": [
+      "Hors ligne",
+      "Par juzʾ"
+    ]
   },
   {
     "name": "Tafsir.app",
@@ -2877,7 +2963,10 @@
     "iosUrl": "https://apps.apple.com/sa/app/%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%AB-%D8%A7%D9%84%D9%82%D8%B1%D8%A2%D9%86%D9%8A/id1450111969",
     "localIcon": "assets/resource-icons/i-f328cdf4ae.webp",
     "details": "Rassemble autour d’un verset les tafsīrs, les lectures, l’iʿrāb, les causes de révélation, les règles juridiques et les dictionnaires. Des muṣḥafs numérisés sont aussi consultables.",
-    "note": "En arabe. L’application demande une connexion."
+    "note": "En arabe. L’application demande une connexion.",
+    "practical": [
+      "Connexion requise"
+    ]
   },
   {
     "name": "Tanzil — Root Search",
@@ -2935,7 +3024,8 @@
     "iosUrl": "",
     "localIcon": "assets/resource-icons/i-39d1edd7b0.webp",
     "details": "Parcourt, écoute et cherche dans le Coran, y compris par racine. Tanzil fournit un texte coranique et des traductions dans plusieurs langues, dont le français.",
-    "note": "La recherche par racine porte sur le texte arabe."
+    "note": "La recherche par racine porte sur le texte arabe.",
+    "practical": []
   },
   {
     "name": "Tarteel",
@@ -3006,7 +3096,11 @@
     "iosUrl": "https://apps.apple.com/us/app/tarteel-ai-quran-memorization/id1391009396",
     "localIcon": "assets/resource-icons/i-df8a31e811.webp",
     "details": "Récitez de mémoire : l’application suit votre voix, dévoile les mots et signale les erreurs. Elle ajoute des objectifs, des statistiques, des traductions et des tafsīrs.",
-    "note": "La détection d’erreurs est payante. L’IA peut se tromper et ne remplace pas un enseignant."
+    "note": "La détection d’erreurs est payante. L’IA peut se tromper et ne remplace pas un enseignant.",
+    "practical": [
+      "Hors ligne en partie",
+      "Par juzʾ"
+    ]
   },
   {
     "name": "Turath",
@@ -3068,7 +3162,10 @@
     "iosUrl": "https://apps.apple.com/sa/app/turath-islamic-library/id6740871791",
     "localIcon": "assets/resource-icons/i-060ef2c5b0.webp",
     "details": "Plus de 8 600 livres arabes classiques issus de Shamela : tafsīr, hadith, fiqh, ʿaqīdah, histoire et langue. Recherche dans le texte intégral avec livre et page, surlignages, citations et PDF numérisés.",
-    "note": "Une recherche par IA renvoie aux pages citées : vérifiez toujours le passage. Lecture hors ligne après téléchargement."
+    "note": "Une recherche par IA renvoie aux pages citées : vérifiez toujours le passage. Lecture hors ligne après téléchargement.",
+    "practical": [
+      "Hors ligne en partie"
+    ]
   },
   {
     "name": "Zekr — Quran metadata",
@@ -3121,7 +3218,8 @@
     "iosUrl": "",
     "localIcon": "assets/resource-icons/i-d1f23e769c.webp",
     "details": "Fichiers du logiciel libre Zekr : noms des sourates en plusieurs langues, racines, ordre de révélation et pagination. Ils servent à construire une application ou une étude.",
-    "note": "Destiné aux développeurs."
+    "note": "Destiné aux développeurs.",
+    "practical": []
   },
   {
     "name": "ʿIlm us Sarf",
@@ -3169,7 +3267,8 @@
     "iosUrl": "",
     "localIcon": "assets/resource-icons/i-617e4eaa5c.webp",
     "details": "Saisissez les lettres d’une racine et choisissez un modèle : l’application génère les tableaux courts ou longs. Passé, présent, futur, impératif et négation sont couverts, à l’actif et au passif.",
-    "note": "Application Android. Présentation en anglais."
+    "note": "Application Android. Présentation en anglais.",
+    "practical": []
   },
   {
     "name": "Ayaty — Mutashabihat al-Quran",
@@ -3218,7 +3317,10 @@
     "iosUrl": "https://apps.apple.com/fr/app/ayaty-mutashabihat-al-quran/id6756410871?platform=ipad",
     "localIcon": "assets/resource-icons/i-f673f40d0d.webp",
     "details": "Rapproche les versets qui se ressemblent et donne, avec des fiches illustrées, des repères pour ne plus les confondre. En mode Tasmi, une autre personne vous écoute et note les erreurs. Un plan de sourate en français couvre les sourates 46 à 114.",
-    "note": "Gratuit et sans publicité, compte facultatif. Le partage des bilans demande Internet."
+    "note": "Gratuit et sans publicité, compte facultatif. Le partage des bilans demande Internet.",
+    "practical": [
+      "Hors ligne en partie"
+    ]
   },
   {
     "name": "Mofassal — Quran Hifz & Review",
@@ -3264,7 +3366,11 @@
     "iosUrl": "https://apps.apple.com/us/app/mofassal-quran-hifz-review/id1584188020",
     "localIcon": "assets/resource-icons/i-a473479bdc.webp",
     "details": "Construit un plan de révision par versets, pages, sourates ou juzʾ, puis garde la trace des erreurs de chaque séance. Un enseignant peut suivre l’élève sur Android.",
-    "note": "Le planning fonctionne hors ligne et se synchronise ensuite, selon l’éditeur."
+    "note": "Le planning fonctionne hors ligne et se synchronise ensuite, selon l’éditeur.",
+    "practical": [
+      "Hors ligne",
+      "Par juzʾ"
+    ]
   },
   {
     "name": "Munajjam — Itqan",
@@ -3310,7 +3416,8 @@
     "iosUrl": "",
     "localIcon": "assets/resource-icons/i-3ac0cb0c32.webp",
     "details": "À partir d’un enregistrement, génère un fichier de repères temporels avec des scores. Utile pour synchroniser le texte et l’audio dans une application.",
-    "note": "Destiné aux développeurs. Contrôlez les repères à l’écoute."
+    "note": "Destiné aux développeurs. Contrôlez les repères à l’écoute.",
+    "practical": []
   },
   {
     "name": "CAMeL Tools",
@@ -3360,7 +3467,8 @@
     "iosUrl": "",
     "localIcon": "assets/resource-icons/i-632b1e68db.webp",
     "details": "Bibliothèque Python qui nettoie, découpe et analyse un texte arabe : normalisation, morphologie et segmentation. Elle fonctionne sous Linux, macOS et Windows.",
-    "note": "Destiné aux développeurs. Qualité non établie sur le texte coranique. Les modèles ont leurs propres licences."
+    "note": "Destiné aux développeurs. Qualité non établie sur le texte coranique. Les modèles ont leurs propres licences.",
+    "practical": []
   },
   {
     "name": "Quranic Universal Library — QUL",
@@ -3412,7 +3520,8 @@
     "iosUrl": "",
     "localIcon": "assets/resource-icons/i-c4a02e8934.webp",
     "details": "Catalogue de données coraniques à télécharger : traductions mot à mot, dont le français, mises en page de muṣḥaf et repères audio, en JSON ou SQLite selon la ressource.",
-    "note": "Destiné aux développeurs. Compte requis pour certains fichiers. Les droits varient selon la ressource."
+    "note": "Destiné aux développeurs. Compte requis pour certains fichiers. Les droits varient selon la ressource.",
+    "practical": []
   },
   {
     "name": "Murajaa",
@@ -3459,7 +3568,10 @@
     "iosUrl": "https://apps.apple.com/us/app/murajaa/id6759305474",
     "localIcon": "assets/resource-icons/i-8c07f9abdd.webp",
     "details": "Répartit vos sourates sur cinq moments de la journée et garde la trace des erreurs par mot ou par verset. Sur iOS, on peut aussi planifier par juzʾ ou ḥizb.",
-    "note": "Gratuit, financé par les dons. Le fonctionnement hors ligne du planning n’est pas confirmé."
+    "note": "Gratuit, financé par les dons. Le fonctionnement hors ligne du planning n’est pas confirmé.",
+    "practical": [
+      "Par juzʾ"
+    ]
   },
   {
     "name": "Quran Foundation Content API",
@@ -3509,7 +3621,8 @@
     "iosUrl": "",
     "localIcon": "assets/resource-icons/i-7fb7973594.webp",
     "details": "Interface de programmation pour afficher des versets, des données mot à mot, des traductions et des récitations avec leurs repères. Des outils JavaScript et Python sont fournis.",
-    "note": "Destiné aux développeurs. Identifiants requis. La redistribution des données brutes est interdite."
+    "note": "Destiné aux développeurs. Identifiants requis. La redistribution des données brutes est interdite.",
+    "practical": []
   },
   {
     "name": "SHAMS — Arabe coranique",
@@ -3562,7 +3675,8 @@
     "iosUrl": "https://apps.apple.com/us/app/shams-arabic-quran/id6505007043",
     "localIcon": "assets/resource-icons/i-7b4f3f6be6.webp",
     "details": "Pour lire le Coran, le mémoriser et apprendre son vocabulaire en français, par racines et par thèmes. Le parcours part de l’alphabet.",
-    "note": "Lecture et mémorisation gratuites. Le parcours complet de vocabulaire et les exercices illimités sont payants."
+    "note": "Lecture et mémorisation gratuites. Le parcours complet de vocabulaire et les exercices illimités sont payants.",
+    "practical": []
   },
   {
     "name": "Institut Imtiyaz — Arabe coranique",
@@ -3612,7 +3726,8 @@
     "iosUrl": "",
     "localIcon": "assets/resource-icons/i-1d9ca34ed2.webp",
     "details": "Application d’entraînement qui accompagne les douze unités du manuel de l’institut : cartes audio, dictées, conjugaison et répétition espacée. Elle s’utilise dans le navigateur et peut s’installer.",
-    "note": "Gratuite et sans inscription. Les leçons complètes sont dans le manuel de l’institut."
+    "note": "Gratuite et sans inscription. Les leçons complètes sont dans le manuel de l’institut.",
+    "practical": []
   },
   {
     "name": "Misbar Quran",
@@ -3661,7 +3776,11 @@
     "iosUrl": "https://apps.apple.com/us/app/misbar-quran-hifz-recite/id6822460485",
     "localIcon": "assets/resource-icons/i-14c1c0625a.webp",
     "details": "Récitez une sourate ou un juzʾ entier au micro : les mots se dévoilent au fur et à mesure et les écarts sont signalés pour être revus.",
-    "note": "Hors ligne et sans publicité selon l’éditeur, avec des achats intégrés sur iOS. La détection peut se tromper. Warsh et Qālūn sont en bêta sur Android."
+    "note": "Hors ligne et sans publicité selon l’éditeur, avec des achats intégrés sur iOS. La détection peut se tromper. Warsh et Qālūn sont en bêta sur Android.",
+    "practical": [
+      "Hors ligne",
+      "Par juzʾ"
+    ]
   },
   {
     "name": "Aswāṭ al-Qurrāʾ — Mutashābihāt",
@@ -3707,6 +3826,9 @@
     "iosUrl": "https://apps.apple.com/fr/app/mutashabihatul-quran/id6739435929",
     "localIcon": "assets/resource-icons/i-8dc08f3d32.webp",
     "details": "Aide à repérer les versets qui se ressemblent et à les réviser, sur le Web ou dans une application du même éditeur qu’Aswāṭ al-Qurrāʾ.",
-    "note": "Le mode hors ligne est annoncé sur iOS et reste à tester."
+    "note": "Le mode hors ligne est annoncé sur iOS et reste à tester.",
+    "practical": [
+      "Hors ligne en partie"
+    ]
   }
 ]
