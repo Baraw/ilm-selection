@@ -1,15 +1,18 @@
+// tools/build_pages.py aligne ce numéro sur celui des pages.
+const VERSION='5.3';
 const PREFIX='ri-selection-';
-const CACHE=PREFIX+'v5-3';
+const CACHE=PREFIX+'v'+VERSION;
 const BASE='/selection/';
 const CDN='https://unpkg.com/';
 const ICONS=CDN+'@material-design-icons/svg@0.14.15/round/';
-const CORE=[BASE,BASE+'index.html',BASE+'assets/app.css?v=5.3',BASE+'assets/app.js?v=5.3',BASE+'data/data.js',BASE+'manifest.webmanifest',BASE+'assets/logo.svg'];
-// Sans ces fichiers externes, l'interface ne démarre pas hors ligne. Une panne du CDN ne bloque pas l'installation.
+const CORE=[BASE,BASE+'index.html',BASE+'assets/app.css?v='+VERSION,BASE+'assets/app.js?v='+VERSION,BASE+'data/data.js',BASE+'manifest.webmanifest',BASE+'assets/logo.svg'];
+// Sans ces fichiers externes, l'interface ne démarre pas hors ligne. Une panne ou une lenteur du CDN ne bloque pas l'installation.
 const EXTERNAL=[CDN+'mdui@2/mdui.css',CDN+'mdui@2/mdui.global.js',...['accessibility_new','account_tree','android','arrow_forward','auto_awesome','balance','chevron_right','close','code','collections_bookmark','construction','dark_mode','expand_less','expand_more','filter_list','folder','format_quote','grid_view','history_edu','home','language','light_mode','local_library','menu','menu_book','open_in_new','phone_iphone','picture_as_pdf','psychology','public','school','search','search_off','smart_toy','text_fields','translate','verified','view_headline','view_list'].map(n=>ICONS+n+'.svg')];
 const open=()=>caches.open(CACHE);
 const match=req=>open().then(c=>c.match(req));
-const store=(req,res)=>{if(res&&res.ok){const copy=res.clone();return open().then(c=>c.put(req,copy)).catch(()=>{})}};
-self.addEventListener('install',e=>e.waitUntil(open().then(c=>c.addAll(CORE)).then(()=>Promise.allSettled(EXTERNAL.map(u=>fetch(u,{mode:'cors'}).then(res=>store(u,res))))).then(()=>self.skipWaiting())));
+const store=(req,res)=>{if(res.ok){const copy=res.clone();return open().then(c=>c.put(req,copy)).catch(()=>{})}};
+const cacheFirst=(req,key=req)=>match(key).then(hit=>hit||fetch(req).then(res=>{store(key,res);return res}));
+self.addEventListener('install',e=>e.waitUntil(open().then(c=>c.addAll(CORE)).then(()=>Promise.allSettled(EXTERNAL.map(u=>fetch(u,{mode:'cors',signal:AbortSignal.timeout(8000)}).then(res=>store(u,res))))).then(()=>self.skipWaiting())));
 // Ne supprimer que les anciennes versions de Sélection : les autres sites de ilm.re partagent la même origine.
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith(PREFIX)&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{
@@ -17,7 +20,7 @@ self.addEventListener('fetch',e=>{
   if(req.method!=='GET')return;
   const u=new URL(req.url);
   if(req.url.startsWith(CDN)){
-    e.respondWith(match(req.url).then(hit=>hit||fetch(req).then(res=>{store(req.url,res);return res})));
+    e.respondWith(cacheFirst(req,req.url));
     return;
   }
   if(u.origin!==self.location.origin)return;
@@ -27,5 +30,5 @@ self.addEventListener('fetch',e=>{
     e.respondWith(fetch(req).then(res=>{store(req,res);return res}).catch(()=>match(req).then(hit=>hit||(isNav?match(BASE):undefined)).then(hit=>hit||Response.error())));
     return;
   }
-  e.respondWith(match(req).then(hit=>hit||fetch(req).then(res=>{store(req,res);return res})));
+  e.respondWith(cacheFirst(req));
 });

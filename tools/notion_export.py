@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Export published resources from Notion to data/resources.json and data/data.js.
+"""Export published resources from Notion to data/resources.json.
+Run tools/build_pages.py afterwards to rebuild data.js and the pages.
 Required env: NOTION_TOKEN. Optional: NOTION_DATA_SOURCE_ID.
 No secrets are written to disk.
 """
@@ -40,7 +41,6 @@ while True:
     if not data.get('has_more'):break
     cursor=data.get('next_cursor')
 (root/'data/resources.json').write_text(json.dumps(rows,ensure_ascii=False,indent=2),encoding='utf-8')
-# Keep existing collections.json and generate data.js
-cols=json.loads((root/'data/collections.json').read_text(encoding='utf-8'))
-(root/'data/data.js').write_text('window.RESOURCE_DATA='+json.dumps(rows,ensure_ascii=False)+';\nwindow.COLLECTION_DATA='+json.dumps(cols,ensure_ascii=False)+';\n',encoding='utf-8')
 print(f'Exported {len(rows)} published resources at {datetime.datetime.now().isoformat()}')
+new=[r['slug'] for r in rows if r['slug'] not in {x.get('slug') for x in old}]
+if new:print('Slugs absents du site, à contrôler avant de construire les pages :',', '.join(new))
