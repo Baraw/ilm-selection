@@ -10,3 +10,7 @@ V5.4 — 30 décembre 2026
 - Menu : signature Madrassah Anass Ibn Mâlik avec son logo, numéro de version discret.
 - Page « Proposer une ressource » : quatre champs obligatoires, 28 facultatifs, brouillon conservé sur l’appareil, doublons signalés.
 - api/proposer.php enregistre les propositions dans un dossier fermé au public. Aucune publication automatique.
+- Mobile : fiche en plein écran, deux rangées de boutons au lieu de trois, présentation réglable dans Affichage.
+- Tablette : menu réduit aux icônes avec leur nom.
+- Grand écran : filtres affichés sur le côté avec le nombre de fiches, lignes plus compactes.
+- Accessibilité : boutons nommés, titres en vrais liens, retour du focus après fermeture. Contrôle axe-core sans défaut sur six écrans.
