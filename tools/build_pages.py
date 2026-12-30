@@ -57,6 +57,13 @@ def home():
                 '<noscript><h1>Ressources islamiques</h1><p>Activez JavaScript pour utiliser la recherche et les filtres.</p></noscript>')
 
 
+def proposal():
+    desc = 'Proposez un site, une application ou un livre à ajouter à l’annuaire. Chaque proposition est vérifiée avant publication.'
+    ld = {'@context': 'https://schema.org', '@type': 'WebPage', 'name': 'Proposer une ressource', 'description': desc, 'url': SITE + 'proposer/'}
+    return page('proposer/', 'Proposer une ressource' + SUFFIX, desc, ld,
+                f'<article><h1>Proposer une ressource</h1><p>{e(desc)}</p><noscript><p>Activez JavaScript pour utiliser le formulaire.</p></noscript></article>')
+
+
 def redirect(target):
     url = e(BASE + target)
     return (f'<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Page déplacée</title><meta name="robots" content="noindex"><link rel="canonical" href="{e(SITE + target)}">'
@@ -72,11 +79,12 @@ def main():
     sys.stdout.reconfigure(encoding='utf-8')
     read = lambda n: json.loads((ROOT / 'data' / n).read_text(encoding='utf-8'))
     rows, cols, moved = read('resources.json'), read('collections.json'), read('redirects.json')
+    site = {**read('site.json'), 'version': VERSION}
     slugs = [r['slug'] for r in rows]
     if not rows or len(set(slugs)) != len(slugs):
         sys.exit('Catalogue vide ou slugs en double : rien n’a été écrit.')
-    out = {'data/data.js': f'window.RESOURCE_DATA={dump(rows)};\nwindow.COLLECTION_DATA={dump(cols)};\n'}
-    pages = [('', home()), *map(collection, cols), *map(resource, rows)]
+    out = {'data/data.js': f'window.RESOURCE_DATA={dump(rows)};\nwindow.COLLECTION_DATA={dump(cols)};\nwindow.SITE={dump(site)};\n'}
+    pages = [('', home()), ('proposer/', proposal()), *map(collection, cols), *map(resource, rows)]
     out.update({p + 'index.html': h for p, h in pages})
     out['sitemap.xml'] = sitemap(p for p, _ in pages)
     for slug, target in moved.items():

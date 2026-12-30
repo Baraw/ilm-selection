@@ -7,3 +7,6 @@ V5.4 — 30 décembre 2026
 - Fiche : informations en tableau, fiabilité en premier, encadré « À savoir ».
 - Tris « Ajout récent » et « Mis à jour » retirés : aucune date dans les données, ils ne triaient rien.
 - La recherche tient compte des descriptions développées.
+- Menu : signature Madrassah Anass Ibn Mâlik avec son logo, numéro de version discret.
+- Page « Proposer une ressource » : quatre champs obligatoires, 28 facultatifs, brouillon conservé sur l’appareil, doublons signalés.
+- api/proposer.php enregistre les propositions dans un dossier fermé au public. Aucune publication automatique.

@@ -5,9 +5,9 @@ const CACHE=PREFIX+'v'+VERSION;
 const BASE='/selection/';
 const CDN='https://unpkg.com/';
 const ICONS=CDN+'@material-design-icons/svg@0.14.15/round/';
-const CORE=[BASE,BASE+'index.html',BASE+'assets/app.css?v='+VERSION,BASE+'assets/app.js?v='+VERSION,BASE+'data/data.js',BASE+'manifest.webmanifest',BASE+'assets/logo.svg'];
+const CORE=[BASE,BASE+'index.html',BASE+'assets/app.css?v='+VERSION,BASE+'assets/app.js?v='+VERSION,BASE+'data/data.js',BASE+'manifest.webmanifest',BASE+'assets/logo.svg',BASE+'assets/aim.webp'];
 // Sans ces fichiers externes, l'interface ne démarre pas hors ligne. Une panne ou une lenteur du CDN ne bloque pas l'installation.
-const EXTERNAL=[CDN+'mdui@2/mdui.css',CDN+'mdui@2/mdui.global.js',...['accessibility_new','account_tree','android','arrow_forward','auto_awesome','balance','chevron_right','close','code','collections_bookmark','construction','dark_mode','expand_less','expand_more','filter_list','folder','format_quote','grid_view','history_edu','home','language','light_mode','local_library','menu','menu_book','open_in_new','phone_iphone','picture_as_pdf','psychology','public','school','search','search_off','smart_toy','text_fields','translate','verified','view_headline','view_list'].map(n=>ICONS+n+'.svg')];
+const EXTERNAL=[CDN+'mdui@2/mdui.css',CDN+'mdui@2/mdui.global.js',...['accessibility_new','account_tree','add_link','android','arrow_forward','auto_awesome','balance','chevron_right','close','code','collections_bookmark','construction','dark_mode','expand_less','expand_more','filter_list','folder','format_quote','grid_view','history_edu','home','language','light_mode','local_library','menu','menu_book','open_in_new','phone_iphone','picture_as_pdf','psychology','public','school','search','search_off','smart_toy','text_fields','translate','verified','view_headline','view_list'].map(n=>ICONS+n+'.svg')];
 const open=()=>caches.open(CACHE);
 const match=req=>open().then(c=>c.match(req));
 const store=(req,res)=>{if(res.ok){const copy=res.clone();return open().then(c=>c.put(req,copy)).catch(()=>{})}};
