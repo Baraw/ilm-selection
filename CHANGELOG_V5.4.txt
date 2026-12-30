@@ -9,8 +9,8 @@ V5.4 — 30 décembre 2026
 - La recherche tient compte des descriptions développées.
 - Menu : signature Madrassah Anass Ibn Mâlik avec son logo, numéro de version discret.
 - Page « Proposer une ressource » : quatre champs obligatoires, 28 facultatifs, brouillon conservé sur l’appareil, doublons signalés.
-- Formulaire masqué tant que data/site.json ne donne pas d’adresse : l’hébergement actuel refuse PHP.
-- api/proposer.php enregistre les propositions dans un dossier fermé au public. Aucune publication automatique.
+- Le service est installé sur aim.re, car l’hébergement d’ilm.re refuse PHP. Sans adresse dans data/site.json, le formulaire est masqué.
+- api/proposer.php enregistre les propositions hors de la partie publique du serveur. Aucune publication automatique.
 - Mobile : fiche en plein écran, deux rangées de boutons au lieu de trois, présentation réglable dans Affichage.
 - Tablette : menu réduit aux icônes avec leur nom.
 - Grand écran : filtres affichés sur le côté avec le nombre de fiches, lignes plus compactes.

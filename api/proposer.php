@@ -1,10 +1,12 @@
 <?php
-// Reçoit une proposition de ressource et l'enregistre dans api/propositions/, dossier fermé au public.
+// Installé sur https://aim.re/ilm/proposer.php : l'hébergement d'ilm.re refuse PHP. Ne pas envoyer ce fichier sur ilm.re.
+// Reçoit une proposition de ressource et l'enregistre à côté de public_html, hors de la partie servie au public.
 // Rien n'est publié : les fichiers sont relus, vérifiés, puis validés à la main.
 declare(strict_types=1);
 header('Content-Type: application/json; charset=utf-8');
 header('Cache-Control: no-store');
 header('X-Content-Type-Options: nosniff');
+header('Vary: Origin');
 
 function repondre(int $code, array $corps): void {
     http_response_code($code);
@@ -18,10 +20,18 @@ const CHOIX = ['prix', 'niveau', 'horsLigne', 'publicite', 'ia', 'essai', 'profi
 const LISTES = ['domaines', 'types', 'fonctions', 'usages', 'public', 'langues', 'plateformes', 'reunion'];
 const LIENS = ['lien', 'lienAndroid', 'lienIos', 'lienAuteur'];
 
-if (($_SERVER['REQUEST_METHOD'] ?? '') !== 'POST') repondre(405, ['erreur' => 'Méthode non autorisée.']);
-$origine = parse_url($_SERVER['HTTP_ORIGIN'] ?? '', PHP_URL_HOST);
-$hote = explode(':', $_SERVER['HTTP_HOST'] ?? '')[0];
-if (!$origine || strcasecmp((string)$origine, $hote) !== 0) repondre(403, ['erreur' => 'Envoi refusé.']);
+$origine = $_SERVER['HTTP_ORIGIN'] ?? '';
+if (!in_array($origine, ['https://ilm.re', 'https://www.ilm.re'], true)) repondre(403, ['erreur' => 'Envoi refusé.']);
+header('Access-Control-Allow-Origin: ' . $origine);
+$methode = $_SERVER['REQUEST_METHOD'] ?? '';
+if ($methode === 'OPTIONS') {
+    header('Access-Control-Allow-Methods: POST');
+    header('Access-Control-Allow-Headers: Content-Type');
+    header('Access-Control-Max-Age: 86400');
+    http_response_code(204);
+    exit;
+}
+if ($methode !== 'POST') repondre(405, ['erreur' => 'Méthode non autorisée.']);
 $brut = file_get_contents('php://input', false, null, 0, 40001);
 if ($brut === false || strlen($brut) > 40000) repondre(413, ['erreur' => 'Proposition trop longue.']);
 $recu = json_decode($brut, true, 6);
@@ -55,9 +65,10 @@ if ($courriel !== '') {
 }
 foreach (['nom', 'lien', 'domaines', 'usage'] as $k) if (empty($f[$k])) repondre(422, ['erreur' => 'Il manque une information obligatoire.', 'champ' => $k]);
 
-$dossier = __DIR__ . '/propositions';
+// public_html/ilm/proposer.php -> dossier ilm-propositions, voisin de public_html. Refuser d'écrire ailleurs.
+if (basename(dirname(__DIR__)) !== 'public_html') repondre(500, ['erreur' => 'Enregistrement impossible pour le moment.']);
+$dossier = dirname(__DIR__, 2) . '/ilm-propositions';
 if (!is_dir($dossier) && !mkdir($dossier, 0700)) repondre(500, ['erreur' => 'Enregistrement impossible pour le moment.']);
-if (!is_file("$dossier/.htaccess")) file_put_contents("$dossier/.htaccess", "Require all denied\n");
 
 // Limites : 5 envois par heure et par adresse, 100 par jour. L'adresse IP n'est jamais conservée, seulement une empreinte du jour.
 $sel = "$dossier/sel.php";
