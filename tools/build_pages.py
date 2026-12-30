@@ -1,0 +1,79 @@
+#!/usr/bin/env python3
+"""Régénère data/data.js, les pages r/ et collection/ depuis data/*.json.
+
+Usage : python tools/build_pages.py [--check]
+--check n'écrit rien et sort en erreur si un fichier n'est plus à jour.
+Aucune page n'est supprimée : les dossiers sans fiche sont seulement signalés.
+"""
+import html, json, pathlib, sys
+
+ROOT = pathlib.Path(__file__).resolve().parents[1]
+SITE = 'https://ilm.re/selection/'
+BASE = '/selection/'
+VERSION = '5.3'
+e = lambda s: html.escape(str(s or ''), quote=True)
+dump = lambda o: json.dumps(o, ensure_ascii=False)
+
+
+def page(path, title, desc, ld, article):
+    t, d, url = e(title + ' — Ressources islamiques'), e(desc), e(SITE + path)
+    ld = dump(ld).replace('<', '\\u003c')
+    return f'''<!doctype html><html lang="fr">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>{t}</title><meta name="description" content="{d}"><meta name="theme-color" content="#00a6b2"><meta name="color-scheme" content="light dark"><link rel="canonical" href="{url}"><link rel="manifest" href="{BASE}manifest.webmanifest"><link rel="icon" href="{BASE}favicon.ico" sizes="any"><link rel="icon" type="image/svg+xml" href="{BASE}assets/logo.svg"><link rel="apple-touch-icon" href="{BASE}assets/icon-192.png"><meta property="og:type" content="website"><meta property="og:title" content="{t}"><meta property="og:description" content="{d}"><meta property="og:url" content="{url}"><meta property="og:image" content="{SITE}assets/og-card.png"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{t}"><meta name="twitter:description" content="{d}"><meta name="twitter:image" content="{SITE}assets/og-card.png"><link rel="preconnect" href="https://unpkg.com" crossorigin><link rel="stylesheet" href="https://unpkg.com/mdui@2/mdui.css"><link rel="stylesheet" href="{BASE}assets/app.css?v={VERSION}"><script type="application/ld+json">{ld}</script></head><body><div id="app" class="app-shell"><aside class="desktop-sidebar" id="desktopSidebar"></aside><mdui-navigation-drawer id="mobileNav" modal close-on-esc close-on-overlay-click class="mobile-nav"></mdui-navigation-drawer><div class="main-shell"><header class="topbar" id="topbar"></header><main id="mainContent" class="main-content">{article}</main></div></div><mdui-navigation-drawer id="detailDrawer" placement="right" modal close-on-esc close-on-overlay-click class="detail-drawer"></mdui-navigation-drawer><mdui-navigation-drawer id="filterDrawer" placement="right" modal close-on-esc close-on-overlay-click class="filter-drawer"></mdui-navigation-drawer><mdui-navigation-drawer id="prefsDrawer" placement="right" modal close-on-esc close-on-overlay-click class="prefs-drawer"></mdui-navigation-drawer><script src="https://unpkg.com/mdui@2/mdui.global.js"></script><script src="{BASE}data/data.js"></script><script defer src="{BASE}assets/app.js?v={VERSION}"></script></body></html>
+'''
+
+
+def resource(r):
+    links = [('Site Web', r.get('webUrl')), ('Android', r.get('androidUrl')), ('iOS', r.get('iosUrl'))]
+    if not any(u for _, u in links):
+        links = [('Ouvrir la ressource', r.get('mainUrl'))]
+    a = '<article class="seo-fallback">' + f'<p><a href="{BASE}">Annuaire</a> → Ressource</p><h1>{e(r["name"])}</h1>'
+    if r.get('author'):
+        a += f'<p>{e(r["author"])}</p>'
+    a += f'<p>{e(r["description"])}</p><p>'
+    a += ' · '.join(f'<a href="{e(u)}" rel="noopener">{n}</a>' for n, u in links if u) + '</p>'
+    for label, key in (('Domaines', 'domains'), ('Fonctions', 'functions')):
+        if r.get(key):
+            a += f'<p><strong>{label} :</strong> {e(", ".join(r[key]))}</p>'
+    path = 'r/' + r['slug'] + '/'
+    ld = {'@context': 'https://schema.org', '@type': 'WebSite', 'name': r['name'],
+          'description': r['description'], 'url': r['mainUrl'], 'inLanguage': r.get('languages', [])}
+    return path, page(path, r['name'], r['description'], ld, a + '</article>')
+
+
+def collection(c):
+    path = 'collection/' + c['id'] + '/'
+    ld = {'@context': 'https://schema.org', '@type': 'CollectionPage', 'name': c['title'],
+          'description': c['description'], 'url': SITE + path}
+    return path, page(path, c['title'], c['description'], ld,
+                      f'<article><h1>{e(c["title"])}</h1><p>{e(c["description"])}</p></article>')
+
+
+def main():
+    sys.stdout.reconfigure(encoding='utf-8')
+    read = lambda n: json.loads((ROOT / 'data' / n).read_text(encoding='utf-8'))
+    rows, cols = read('resources.json'), read('collections.json')
+    slugs = [r['slug'] for r in rows]
+    if not rows or len(set(slugs)) != len(slugs):
+        sys.exit('Catalogue vide ou slugs en double : rien n’a été écrit.')
+    out = {'data/data.js': f'window.RESOURCE_DATA={dump(rows)};\nwindow.COLLECTION_DATA={dump(cols)};\n'}
+    out.update({p + 'index.html': h for p, h in [*map(resource, rows), *map(collection, cols)]})
+    stale = []
+    for name, text in out.items():
+        f = ROOT / name
+        if not f.exists() or f.read_text(encoding='utf-8') != text:
+            stale.append(name)
+            if '--check' not in sys.argv:
+                f.parent.mkdir(parents=True, exist_ok=True)
+                f.write_text(text, encoding='utf-8', newline='\n')
+    orphans = sorted({p.name for p in (ROOT / 'r').iterdir() if p.is_dir()} - set(slugs))
+    print(f'{len(rows)} fiches, {len(cols)} collections, {len(stale)} fichier(s) à régénérer' if '--check' in sys.argv
+          else f'{len(rows)} fiches, {len(cols)} collections, {len(stale)} fichier(s) écrits')
+    if orphans:
+        print('Pages sans fiche (non supprimées) :', ', '.join(orphans))
+    if stale and '--check' in sys.argv:
+        sys.exit(1)
+
+
+if __name__ == '__main__':
+    main()

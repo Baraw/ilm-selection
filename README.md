@@ -12,6 +12,6 @@ Ouvrir http://127.0.0.1:8080/selection/ dans le navigateur. Les chemins de la PW
 
 ## Données
 
-Le site fonctionne avec les fichiers fournis. Le connecteur Notion est facultatif. Voir tools/README_AUTOMATION.md avant un nouvel export. Les pages de détail statiques héritées de la V5.2 et les collections nécessitent une vérification séparée avant déploiement.
+Le site fonctionne avec les fichiers fournis. Le connecteur Notion est facultatif. Voir tools/README_AUTOMATION.md avant un nouvel export. Après toute modification de data/resources.json, lancer python tools/build_pages.py : il régénère data/data.js, les fiches r/ et les collections.
 
 Les conditions de réutilisation des contenus et icônes tiers doivent être vérifiées individuellement. Les licences du projet restent à choisir.

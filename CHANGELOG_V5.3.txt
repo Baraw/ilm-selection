@@ -1,0 +1,9 @@
+V5.3 — 30 décembre 2026
+- Dix auteurs ajoutés après contrôle de la source.
+- Pages r/ et collection/ régénérées depuis les données : liens iOS et Android, fonctions et auteurs à jour.
+- Ces pages utilisent les fichiers du site courant et non plus ceux de ilm.re. Le panneau Affichage y fonctionne.
+- Les adresses collection/… affichent leur collection.
+- Hors ligne : MDUI et les icônes sont mis en cache à l’installation. Toutes les fiches s’ouvrent sans visite préalable.
+- La mise à jour du cache ne touche plus aux autres sites du domaine.
+- Mobile : la description des cartes est lisible sur deux lignes.
+- tools/build_pages.py régénère data.js et les 66 pages. Option --check pour contrôler.

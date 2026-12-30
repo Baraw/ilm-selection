@@ -37,7 +37,7 @@ function applyPrefs(){
   root.dataset.text=String(prefs.text);root.dataset.contrast=prefs.contrast?'high':'normal';root.dataset.motion=prefs.motion?'reduced':'normal';
 }
 function savePrefs(){localStorage.setItem('ri3:prefs',JSON.stringify(prefs));applyPrefs()}
-function parseUrl(){const p=new URLSearchParams(location.search);state.q=p.get('q')||'';state.domain=p.get('domain')||'';state.sub=p.get('sub')||'';state.sort=p.get('sort')||'relevance';state.collection=p.get('collection')||'';const path=decodeURI(location.pathname);const m=path.match(/\/selection\/r\/(.+?)\/?$/);state.detailSlug=m?decodeURIComponent(m[1]):'';}
+function parseUrl(){const p=new URLSearchParams(location.search);state.q=p.get('q')||'';state.domain=p.get('domain')||'';state.sub=p.get('sub')||'';state.sort=p.get('sort')||'relevance';state.collection=p.get('collection')||'';const path=decodeURI(location.pathname);const m=path.match(/\/selection\/r\/(.+?)\/?$/);state.detailSlug=m?decodeURIComponent(m[1]):'';const c=path.match(/\/selection\/collection\/([^/]+)\/?$/);if(c&&!state.collection&&C.some(x=>x.id===c[1]))state.collection=c[1];}
 function syncUrl(replace=true){const p=new URLSearchParams();if(state.q)p.set('q',state.q);if(state.domain)p.set('domain',state.domain);if(state.sub)p.set('sub',state.sub);if(state.sort!=='relevance')p.set('sort',state.sort);if(state.collection)p.set('collection',state.collection);const url=BASE+(p.toString()?'?'+p:'');history[replace?'replaceState':'pushState']({},'',url)}
 function resourceUrl(r){return BASE+'r/'+encodeURIComponent(r.slug)+'/'}
 function matchSub(r){if(!state.sub)return true;const arr=subMap[state.domain]?.[state.sub]||[];return arr.some(v=>r.functions?.includes(v))}
