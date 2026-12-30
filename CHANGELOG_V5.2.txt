@@ -1,0 +1,7 @@
+V5.2 — correction de stabilité
+
+- Corrige le HTML cassé pouvant afficher un fragment `">` quand un logo local échoue.
+- Le fallback d’icône n’injecte plus de HTML dans un attribut onerror.
+- Version des assets portée à 5.2.
+- Cache Service Worker porté à ri-selection-v5-2 pour forcer la mise à jour.
+- Vérifications statiques effectuées sur JavaScript, CSS, HTML et données.

@@ -1,0 +1,91 @@
+[
+  {
+    "id": "hifdh",
+    "title": "Mémoriser & réviser le Coran",
+    "description": "Hifdh, auto-test, répétition, révision et mutashābihāt.",
+    "match": {
+      "functions": [
+        "Mémorisation",
+        "Révision",
+        "Répétition",
+        "Mutashābihāt"
+      ]
+    }
+  },
+  {
+    "id": "word-by-word",
+    "title": "Étudier le Coran mot à mot",
+    "description": "Mot-à-mot, racines, occurrences et vocabulaire coranique.",
+    "match": {
+      "functions": [
+        "Mot-à-mot",
+        "Racines",
+        "Vocabulaire"
+      ]
+    }
+  },
+  {
+    "id": "grammar",
+    "title": "Grammaire, iʿrāb & morphologie du Coran",
+    "description": "Iʿrāb, ṣarf, naḥw, morphologie et racines.",
+    "match": {
+      "functions": [
+        "Iʿrāb",
+        "Ṣarf",
+        "Naḥw",
+        "Morphologie"
+      ]
+    }
+  },
+  {
+    "id": "hadith",
+    "title": "Étudier le Hadith",
+    "description": "Collections, recherche, écoute et vérification des références.",
+    "match": {
+      "domains": [
+        "Hadith"
+      ]
+    }
+  },
+  {
+    "id": "libraries",
+    "title": "Bibliothèques & kutub",
+    "description": "Bibliothèques numériques, ouvrages islamiques et PDF.",
+    "match": {
+      "domains": [
+        "Bibliothèques & Livres"
+      ]
+    }
+  },
+  {
+    "id": "arabic",
+    "title": "Apprendre l’arabe",
+    "description": "Dictionnaires, conjugaison, ṣarf, naḥw et vocabulaire.",
+    "match": {
+      "domains": [
+        "Arabe"
+      ]
+    }
+  },
+  {
+    "id": "teaching",
+    "title": "Enseignement & supports pédagogiques",
+    "description": "Ressources utiles aux enseignants et à la préparation des cours.",
+    "match": {
+      "uses": [
+        "Enseignement",
+        "Préparation de cours"
+      ]
+    }
+  },
+  {
+    "id": "dev",
+    "title": "Données & outils pour développeurs",
+    "description": "APIs, métadonnées et données réutilisables.",
+    "match": {
+      "functions": [
+        "API / données"
+      ]
+    }
+  }
+]

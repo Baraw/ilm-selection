@@ -1,0 +1,45 @@
+#!/usr/bin/env python3
+"""Export published resources from Notion to data/resources.json and data/data.js.
+Required env: NOTION_TOKEN. Optional: NOTION_DATA_SOURCE_ID.
+No secrets are written to disk.
+"""
+import os,json,urllib.request,datetime,pathlib,re,unicodedata
+TOKEN=os.environ['NOTION_TOKEN']
+DS=os.environ['NOTION_DATA_SOURCE_ID']
+BASE='https://api.notion.com/v1'
+HEAD={'Authorization':'Bearer '+TOKEN,'Notion-Version':'2025-09-03','Content-Type':'application/json'}
+def call(path,body):
+    req=urllib.request.Request(BASE+path,data=json.dumps(body).encode(),headers=HEAD,method='POST')
+    with urllib.request.urlopen(req,timeout=30) as r:return json.load(r)
+def title(p):return ''.join(x.get('plain_text','') for x in p.get('title',[]))
+def rich(p):return ''.join(x.get('plain_text','') for x in p.get('rich_text',[]))
+def multi(p):return [x['name'] for x in p.get('multi_select',[])]
+def sel(p):return (p.get('select') or {}).get('name','')
+def url(p):return p.get('url') or ''
+root=pathlib.Path(__file__).resolve().parents[1]
+try:
+    old=json.loads((root/'data/resources.json').read_text(encoding='utf-8'))
+except Exception:
+    old=[]
+old_icons={x.get('slug'):x.get('localIcon','') for x in old if x.get('slug')}
+def slugify(s):
+    s=unicodedata.normalize('NFKD',s)
+    s=''.join(c for c in s if not unicodedata.combining(c))
+    s=re.sub(r'[^\w\s-]','',s.lower(),flags=re.UNICODE)
+    return re.sub(r'[\s_]+','-',s).strip('-')[:100]
+rows=[]; cursor=None
+while True:
+    body={'page_size':100,'filter':{'property':'Statut','select':{'equals':'Publié'}}}
+    if cursor: body['start_cursor']=cursor
+    data=call(f'/data_sources/{DS}/query',body)
+    for pg in data.get('results',[]):
+        p=pg['properties']
+        name=title(p.get('Nom',{})); slug=rich(p.get('Slug',{})) or slugify(name)
+        rows.append({'name':name,'slug':slug,'localIcon':old_icons.get(slug,''),'mainUrl':url(p.get('URL principale',{})),'webUrl':url(p.get('URL Web',{})),'androidUrl':url(p.get('URL Android',{})),'iosUrl':url(p.get('URL iOS',{})),'description':rich(p.get('Description courte',{})),'author':rich(p.get('Auteur / organisme',{})),'domains':multi(p.get('Domaines',{})),'functions':multi(p.get('Fonctions',{})),'uses':multi(p.get('Usages',{})),'audience':multi(p.get('Public',{})),'languages':multi(p.get('Langues',{})),'platforms':multi(p.get('Plateformes',{})),'level':sel(p.get('Niveau',{})),'access':sel(p.get('Accès',{})),'ai':sel(p.get('IA',{})),'reliability':sel(p.get('Fiabilité',{})),'selected':bool(p.get('Ma sélection',{}).get('checkbox')),'reunion':multi(p.get('Lien Réunion',{})),'keywords':[x.strip() for x in rich(p.get('Mots-clés',{})).split(',') if x.strip()]})
+    if not data.get('has_more'):break
+    cursor=data.get('next_cursor')
+(root/'data/resources.json').write_text(json.dumps(rows,ensure_ascii=False,indent=2),encoding='utf-8')
+# Keep existing collections.json and generate data.js
+cols=json.loads((root/'data/collections.json').read_text(encoding='utf-8'))
+(root/'data/data.js').write_text('window.RESOURCE_DATA='+json.dumps(rows,ensure_ascii=False)+';\nwindow.COLLECTION_DATA='+json.dumps(cols,ensure_ascii=False)+';\n',encoding='utf-8')
+print(f'Exported {len(rows)} published resources at {datetime.datetime.now().isoformat()}')

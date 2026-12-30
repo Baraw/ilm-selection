@@ -1,0 +1,10 @@
+V4
+- correction du crash querySelectorAll (root selector string)
+- suppression de la dépendance Google Fonts pour les icônes
+- icônes Material Design SVG via le même CDN que MDUI
+- palette cyan/jaune forcée (plus de violet MDUI par défaut)
+- accueil fortement compacté : les vraies ressources apparaissent immédiatement
+- détails mobile ouverts en drawer avec retour en haut automatique
+- service worker V4 network-first pour éviter les anciens CSS/JS en cache
+- actions Web/Android/iOS/PDF conservées directement dans les listes
+- modèle de synchronisation gratuite Notion → JSON ajouté dans /tools

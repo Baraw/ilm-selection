@@ -1,0 +1,40 @@
+{
+  "name": "Ressources islamiques",
+  "short_name": "Ressources",
+  "description": "Annuaire de ressources islamiques",
+  "start_url": "/selection/",
+  "scope": "/selection/",
+  "display": "standalone",
+  "background_color": "#f7fcfc",
+  "theme_color": "#00a6b2",
+  "lang": "fr",
+  "dir": "ltr",
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Coran",
+      "url": "/selection/?domain=Coran"
+    },
+    {
+      "name": "Hadith",
+      "url": "/selection/?domain=Hadith"
+    },
+    {
+      "name": "Arabe",
+      "url": "/selection/?domain=Arabe"
+    }
+  ]
+}
