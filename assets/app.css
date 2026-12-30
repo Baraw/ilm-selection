@@ -100,3 +100,4 @@ mark{background:rgb(var(--mdui-color-secondary-container));color:rgb(var(--mdui-
 /* V5.2: fallback sûr si un logo local ne charge pas */
 .resource-fallback-slot mdui-icon{font-size:24px;color:rgb(var(--mdui-color-on-primary-container))}
 @media(max-width:780px){.resource-body{grid-column:2;min-width:0}}
+.filter-mode{display:flex;align-items:center;gap:10px;margin-bottom:10px;font-size:.88rem}

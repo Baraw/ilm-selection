@@ -6,4 +6,7 @@ V5.3 — 30 décembre 2026
 - Hors ligne : MDUI et les icônes sont mis en cache à l’installation. Toutes les fiches s’ouvrent sans visite préalable.
 - La mise à jour du cache ne touche plus aux autres sites du domaine.
 - Mobile : la description des cartes occupe toute la largeur.
-- tools/build_pages.py régénère data.js et les 66 pages. Option --check pour contrôler.
+- tools/build_pages.py régénère data.js, sitemap.xml, l’accueil et toutes les pages. Option --check pour contrôler.
+- 56 fiches : Organised Quran et revision.quran.re retirées, leurs adresses redirigent.
+- Tags revus avec prudence. « IA : Aucune » devient « Non évalué » quand rien n’a été vérifié.
+- Filtres conservés dans le lien partagé. Option pour exiger toutes les fonctions choisies.
