@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Régénère data/data.js, les pages r/ et collection/ depuis data/*.json.
+"""Régénère data/data.js, sitemap.xml, les pages r/ et collection/ depuis data/*.json.
 
 Usage : python tools/build_pages.py [--check]
 --check n'écrit rien et sort en erreur si un fichier n'est plus à jour.
 Aucune page n'est supprimée : les dossiers sans fiche sont seulement signalés.
 """
-import html, json, pathlib, sys
+import html, json, pathlib, sys, urllib.parse
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 SITE = 'https://ilm.re/selection/'
@@ -49,15 +49,32 @@ def collection(c):
                       f'<article><h1>{e(c["title"])}</h1><p>{e(c["description"])}</p></article>')
 
 
+def redirect(slug, target):
+    url = e(BASE + target)
+    return (f'<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Page déplacée</title><meta name="robots" content="noindex"><link rel="canonical" href="{e(SITE + target)}">'
+            f'<meta http-equiv="refresh" content="0;url={url}"></head><body><p>Cette page a été déplacée. <a href="{url}">Continuer</a></p></body></html>\n')
+
+
+def sitemap(paths):
+    urls = ''.join(f'<url><loc>{SITE}{urllib.parse.quote(p)}</loc><changefreq>weekly</changefreq></url>\n' for p in paths)
+    return f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{urls}</urlset>'
+
+
 def main():
     sys.stdout.reconfigure(encoding='utf-8')
     read = lambda n: json.loads((ROOT / 'data' / n).read_text(encoding='utf-8'))
-    rows, cols = read('resources.json'), read('collections.json')
+    rows, cols, moved = read('resources.json'), read('collections.json'), read('redirects.json')
     slugs = [r['slug'] for r in rows]
     if not rows or len(set(slugs)) != len(slugs):
         sys.exit('Catalogue vide ou slugs en double : rien n’a été écrit.')
     out = {'data/data.js': f'window.RESOURCE_DATA={dump(rows)};\nwindow.COLLECTION_DATA={dump(cols)};\n'}
-    out.update({p + 'index.html': h for p, h in [*map(resource, rows), *map(collection, cols)]})
+    pages = [*map(collection, cols), *map(resource, rows)]
+    out.update({p + 'index.html': h for p, h in pages})
+    out['sitemap.xml'] = sitemap(['', *(p for p, _ in pages)])
+    for slug, target in moved.items():
+        if slug in slugs or (target and target + 'index.html' not in out):
+            sys.exit(f'Redirection invalide : {slug} vers {target}')
+        out[f'r/{slug}/index.html'] = redirect(slug, target)
     stale = []
     for name, text in out.items():
         f = ROOT / name
@@ -66,7 +83,7 @@ def main():
             if '--check' not in sys.argv:
                 f.parent.mkdir(parents=True, exist_ok=True)
                 f.write_text(text, encoding='utf-8', newline='\n')
-    orphans = sorted({p.name for p in (ROOT / 'r').iterdir() if p.is_dir()} - set(slugs))
+    orphans = sorted({p.name for p in (ROOT / 'r').iterdir() if p.is_dir()} - set(slugs) - set(moved))
     print(f'{len(rows)} fiches, {len(cols)} collections, {len(stale)} fichier(s) à régénérer' if '--check' in sys.argv
           else f'{len(rows)} fiches, {len(cols)} collections, {len(stale)} fichier(s) écrits')
     if orphans:

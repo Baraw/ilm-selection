@@ -33,7 +33,7 @@
     "access": "Gratuit",
     "slug": "jamiʿ-al-kutub-at-tisʿah-جامع-الكتب-التسعة",
     "level": "",
-    "ai": "Aucune",
+    "ai": "Non évalué",
     "reliability": "Non évalué",
     "selected": false,
     "reunion": [],
@@ -85,7 +85,7 @@
     "access": "Gratuit",
     "slug": "al-bahith-al-hadithi-الباحث-الحديثي",
     "level": "",
-    "ai": "Aucune",
+    "ai": "Non évalué",
     "reliability": "Non évalué",
     "selected": false,
     "reunion": [],
@@ -141,7 +141,7 @@
     "access": "Gratuit",
     "slug": "al-mawsuʿah-al-hadithiyyah",
     "level": "",
-    "ai": "Aucune",
+    "ai": "Non évalué",
     "reliability": "Non évalué",
     "selected": false,
     "reunion": [],
@@ -200,7 +200,7 @@
     "access": "Gratuit",
     "slug": "al-muqri-المقري",
     "level": "",
-    "ai": "Aucune",
+    "ai": "Non évalué",
     "reliability": "Non évalué",
     "selected": false,
     "reunion": [],
@@ -236,7 +236,6 @@
       "Translittération",
       "Tafsīr",
       "Recherche",
-      "Iʿrāb",
       "Références"
     ],
     "uses": [
@@ -257,7 +256,7 @@
     "access": "Gratuit",
     "slug": "alimorg-quran",
     "level": "",
-    "ai": "Aucune",
+    "ai": "Non évalué",
     "reliability": "Non évalué",
     "selected": false,
     "reunion": [],
@@ -306,7 +305,7 @@
     "access": "Gratuit",
     "slug": "almaany-arabe-arabe",
     "level": "",
-    "ai": "Aucune",
+    "ai": "Non évalué",
     "reliability": "Non évalué",
     "selected": false,
     "reunion": [],
@@ -347,10 +346,10 @@
     "platforms": [
       "Web"
     ],
-    "access": "Gratuit",
+    "access": "Non renseigné",
     "slug": "almaany-conjugueur-arabe",
     "level": "",
-    "ai": "Aucune",
+    "ai": "Non évalué",
     "reliability": "Non évalué",
     "selected": false,
     "reunion": [],
@@ -398,7 +397,7 @@
     "access": "Gratuit",
     "slug": "almaany-dictionnaire-arabe-francais",
     "level": "",
-    "ai": "Aucune",
+    "ai": "Non évalué",
     "reliability": "Non évalué",
     "selected": false,
     "reunion": [],
@@ -442,10 +441,10 @@
     "platforms": [
       "Web"
     ],
-    "access": "Gratuit",
+    "access": "Non renseigné",
     "slug": "almaany-recherche-coranique",
     "level": "",
-    "ai": "Aucune",
+    "ai": "Non évalué",
     "reliability": "Non évalué",
     "selected": false,
     "reunion": [],
@@ -491,7 +490,7 @@
     "access": "Gratuit",
     "slug": "almaany-synonymes-et-antonymes",
     "level": "",
-    "ai": "Aucune",
+    "ai": "Non évalué",
     "reliability": "Non évalué",
     "selected": false,
     "reunion": [],
@@ -512,7 +511,7 @@
   {
     "name": "AlQuran Cloud API",
     "description": "API et services de données coraniques avec documentation publique.",
-    "author": "IslamicCorpus",
+    "author": "Islamic Network",
     "domains": [
       "Coran",
       "Outils"
@@ -543,7 +542,7 @@
     "access": "Open source",
     "slug": "alquran-cloud-api",
     "level": "",
-    "ai": "Aucune",
+    "ai": "Non évalué",
     "reliability": "Non évalué",
     "selected": false,
     "reunion": [],
@@ -593,7 +592,7 @@
     "access": "Gratuit",
     "slug": "asim-iqbal-2nd-islamic-arabic-projects",
     "level": "",
-    "ai": "Aucune",
+    "ai": "Non évalué",
     "reliability": "Non évalué",
     "selected": false,
     "reunion": [],
@@ -651,7 +650,7 @@
     "slug": "aswat-al-qurraʾ",
     "author": "Aswaatul Qurraa",
     "level": "",
-    "ai": "Aucune",
+    "ai": "Non évalué",
     "reliability": "Non évalué",
     "selected": false,
     "reunion": [],
@@ -667,8 +666,8 @@
     "collections": [],
     "mainUrl": "https://www.aswaatulqurraa.com/",
     "webUrl": "https://www.aswaatulqurraa.com/",
-    "androidUrl": "https://play.google.com/store/apps/details?id=com.aswaatulqurraa.mutashabihatul_quran",
-    "iosUrl": "https://apps.apple.com/fr/app/mutashabihatul-quran/id6739435929",
+    "androidUrl": "https://play.google.com/store/apps/details?id=com.aswaatulqurraa.aswaatul_qurraa",
+    "iosUrl": "https://apps.apple.com/fr/app/aswaatul-qurraa-quran-audio/id6821480229",
     "localIcon": "assets/resource-icons/r-00b076065e.svg"
   },
   {
@@ -698,10 +697,10 @@
     "platforms": [
       "Web"
     ],
-    "access": "Gratuit",
+    "access": "Non renseigné",
     "slug": "baheth",
     "level": "",
-    "ai": "Aucune",
+    "ai": "Non évalué",
     "reliability": "Non évalué",
     "selected": false,
     "reunion": [],
@@ -746,7 +745,7 @@
     "access": "Gratuit",
     "slug": "conjugueur-arabe-educapp",
     "level": "",
-    "ai": "Aucune",
+    "ai": "Non évalué",
     "reliability": "Non évalué",
     "selected": false,
     "reunion": [],
@@ -796,7 +795,7 @@
     "access": "Gratuit",
     "slug": "emadrasa-dars-nizami",
     "level": "",
-    "ai": "Aucune",
+    "ai": "Non évalué",
     "reliability": "Non évalué",
     "selected": false,
     "reunion": [],
@@ -858,7 +857,7 @@
     "access": "Freemium",
     "slug": "quranic-learn-quran-arabic",
     "level": "Tous niveaux",
-    "ai": "Aucune",
+    "ai": "Non évalué",
     "reliability": "Non évalué",
     "selected": false,
     "reunion": [],
@@ -911,7 +910,7 @@
     "access": "Gratuit",
     "slug": "ghareeb",
     "level": "",
-    "ai": "Aucune",
+    "ai": "Non évalué",
     "reliability": "Non évalué",
     "selected": false,
     "reunion": [],
@@ -969,7 +968,7 @@
     "slug": "islamawakened-quran-root-index",
     "author": "",
     "level": "",
-    "ai": "Aucune",
+    "ai": "Non évalué",
     "reliability": "Non évalué",
     "selected": false,
     "reunion": [],
@@ -1031,7 +1030,7 @@
     "access": "Gratuit",
     "slug": "islamicity-quran-search",
     "level": "",
-    "ai": "Aucune",
+    "ai": "Non évalué",
     "reliability": "Non évalué",
     "selected": false,
     "reunion": [],
@@ -1085,7 +1084,7 @@
     "access": "Gratuit",
     "slug": "iʿrab-al-qurʾan-al-karim",
     "level": "",
-    "ai": "Aucune",
+    "ai": "Non évalué",
     "reliability": "Non évalué",
     "selected": false,
     "reunion": [],
@@ -1135,7 +1134,7 @@
     "access": "Gratuit",
     "slug": "kalimah",
     "level": "",
-    "ai": "Aucune",
+    "ai": "Non évalué",
     "reliability": "Non évalué",
     "selected": false,
     "reunion": [],
@@ -1190,13 +1189,12 @@
       "Arabe"
     ],
     "platforms": [
-      "Web",
       "iOS"
     ],
     "access": "Gratuit",
     "slug": "al-kashshaf-المكتبة-القرانية",
     "level": "",
-    "ai": "Aucune",
+    "ai": "Non évalué",
     "reliability": "Non évalué",
     "selected": false,
     "reunion": [],
@@ -1226,7 +1224,6 @@
     "functions": [
       "Lecture",
       "Traduction",
-      "API / données",
       "Recherche"
     ],
     "uses": [
@@ -1250,7 +1247,7 @@
     "slug": "le-noble-coran",
     "author": "",
     "level": "",
-    "ai": "Aucune",
+    "ai": "Non évalué",
     "selected": false,
     "reunion": [],
     "keywords": [
@@ -1299,7 +1296,7 @@
     "access": "Gratuit",
     "slug": "madrasah-teacher-tas-heel-series",
     "level": "",
-    "ai": "Aucune",
+    "ai": "Non évalué",
     "reliability": "Non évalué",
     "selected": false,
     "reunion": [],
@@ -1351,7 +1348,7 @@
     "access": "Freemium",
     "slug": "maktab-islamic-library",
     "level": "",
-    "ai": "Aucune",
+    "ai": "Non évalué",
     "reliability": "Non évalué",
     "selected": false,
     "reunion": [],
@@ -1401,7 +1398,7 @@
     "slug": "memoquran",
     "author": "Madrassah Anas Ibn Malik (AIM)",
     "level": "",
-    "ai": "Aucune",
+    "ai": "Non évalué",
     "reliability": "Non évalué",
     "selected": false,
     "keywords": [
@@ -1463,7 +1460,7 @@
     "access": "Gratuit",
     "slug": "muhaffidh",
     "level": "",
-    "ai": "Aucune",
+    "ai": "Fonction IA secondaire",
     "reliability": "Non évalué",
     "selected": false,
     "reunion": [],
@@ -1514,7 +1511,7 @@
     "access": "Gratuit",
     "slug": "mutoonone-sunan",
     "level": "",
-    "ai": "Aucune",
+    "ai": "Non évalué",
     "reliability": "Non évalué",
     "selected": false,
     "reunion": [],
@@ -1566,7 +1563,7 @@
     "access": "Gratuit",
     "slug": "nuqayah",
     "level": "",
-    "ai": "Aucune",
+    "ai": "Non évalué",
     "reliability": "Non évalué",
     "selected": false,
     "reunion": [],
@@ -1605,7 +1602,6 @@
     "languages": [
       "Arabe",
       "Anglais",
-      "Français",
       "Ourdou",
       "Autre"
     ],
@@ -1616,7 +1612,7 @@
     "slug": "onlinequranio",
     "author": "",
     "level": "",
-    "ai": "Aucune",
+    "ai": "Non évalué",
     "reliability": "Non évalué",
     "selected": false,
     "reunion": [],
@@ -1663,7 +1659,7 @@
     "slug": "openislam-root-words",
     "author": "",
     "level": "",
-    "ai": "Aucune",
+    "ai": "Non évalué",
     "reliability": "Non évalué",
     "selected": false,
     "reunion": [],
@@ -1684,61 +1680,6 @@
     "androidUrl": "",
     "iosUrl": "",
     "localIcon": "assets/resource-icons/r-95cd41064e.svg"
-  },
-  {
-    "name": "Organised Quran — Word for Word",
-    "description": "Outil d’étude mot-à-mot avec arabe, translittération et exploration du vocabulaire.",
-    "domains": [
-      "Coran",
-      "Arabe"
-    ],
-    "functions": [
-      "Mot-à-mot",
-      "Translittération",
-      "Recherche",
-      "Racines"
-    ],
-    "uses": [
-      "Étude personnelle",
-      "Recherche"
-    ],
-    "audience": [
-      "Étudiants"
-    ],
-    "languages": [
-      "Arabe",
-      "Anglais",
-      "Translittération"
-    ],
-    "platforms": [
-      "Web"
-    ],
-    "access": "Gratuit",
-    "slug": "organised-quran-word-for-word",
-    "author": "",
-    "level": "",
-    "ai": "Aucune",
-    "reliability": "Non évalué",
-    "selected": false,
-    "reunion": [],
-    "keywords": [
-      "Coran",
-      "Arabe",
-      "Mot-à-mot",
-      "Translittération",
-      "Audio",
-      "API / données",
-      "sélection par verset",
-      "lecture droite à gauche",
-      "كلمة بكلمة",
-      "verset par verset"
-    ],
-    "collections": [],
-    "mainUrl": "https://www.organisedquran.com/quran-word-for-word",
-    "webUrl": "https://www.organisedquran.com/quran-word-for-word",
-    "androidUrl": "",
-    "iosUrl": "",
-    "localIcon": "assets/resource-icons/r-6534eae920.svg"
   },
   {
     "name": "QamarApps — Quran 13 Line",
@@ -1777,7 +1718,7 @@
     "access": "Freemium",
     "slug": "qamarapps-quran-13-line",
     "level": "",
-    "ai": "Aucune",
+    "ai": "Non évalué",
     "reliability": "Non évalué",
     "selected": false,
     "reunion": [],
@@ -1835,7 +1776,7 @@
     "access": "Gratuit",
     "slug": "qariapp",
     "level": "",
-    "ai": "Aucune",
+    "ai": "Non évalué",
     "reliability": "Non évalué",
     "selected": false,
     "reunion": [],
@@ -1882,7 +1823,7 @@
     "access": "Gratuit",
     "slug": "quraanio-group-khatam-tracker",
     "level": "",
-    "ai": "Aucune",
+    "ai": "Non évalué",
     "reliability": "Non évalué",
     "selected": false,
     "reunion": [],
@@ -1918,8 +1859,6 @@
       "Révision",
       "Audio",
       "Traduction",
-      "Tafsīr",
-      "Mot-à-mot",
       "Cours"
     ],
     "uses": [
@@ -1933,7 +1872,6 @@
       "Tout public"
     ],
     "languages": [
-      "Arabe",
       "Anglais"
     ],
     "platforms": [
@@ -1944,7 +1882,7 @@
     "access": "Freemium",
     "slug": "quran-academy",
     "level": "",
-    "ai": "Aucune",
+    "ai": "Non évalué",
     "reliability": "Non évalué",
     "selected": false,
     "reunion": [],
@@ -1960,8 +1898,8 @@
     "collections": [],
     "mainUrl": "https://quranacademy.io/apps",
     "webUrl": "https://quranacademy.io/apps",
-    "androidUrl": "",
-    "iosUrl": "",
+    "androidUrl": "https://play.google.com/store/apps/details?id=com.quranacademy.qurancompanion.memorizequran",
+    "iosUrl": "https://apps.apple.com/fr/app/quran-companion-memorize-quran/id1111843462",
     "localIcon": "assets/resource-icons/r-7d1a5fdf3c.svg"
   },
   {
@@ -1997,7 +1935,7 @@
     "access": "Gratuit",
     "slug": "quran-ayat-navigator-revive-arabic",
     "level": "",
-    "ai": "Aucune",
+    "ai": "Non évalué",
     "reliability": "Non évalué",
     "selected": false,
     "reunion": [],
@@ -2025,7 +1963,7 @@
   },
   {
     "name": "Quran Central",
-    "description": "Plateforme de lecture et d’écoute du Coran avec nombreux récitateurs, traduction et qirāʾāt.",
+    "description": "Plateforme de lecture et d’écoute du Coran avec nombreux récitateurs et traduction.",
     "domains": [
       "Coran"
     ],
@@ -2033,7 +1971,6 @@
       "Lecture",
       "Audio",
       "Traduction",
-      "Qirāʾāt",
       "Translittération",
       "Répétition",
       "Mémorisation",
@@ -2059,14 +1996,13 @@
     "slug": "quran-central",
     "author": "Muslim Central",
     "level": "",
-    "ai": "Aucune",
+    "ai": "Non évalué",
     "reliability": "Non évalué",
     "selected": false,
     "reunion": [],
     "keywords": [
       "Coran",
       "Audio",
-      "Qirāʾāt",
       "récitateurs",
       "hors ligne",
       "hifz",
@@ -2114,7 +2050,7 @@
     "slug": "quran-clip-helper",
     "author": "",
     "level": "",
-    "ai": "Aucune",
+    "ai": "Non évalué",
     "reliability": "Non évalué",
     "selected": false,
     "reunion": [],
@@ -2151,18 +2087,16 @@
       "Tout public"
     ],
     "languages": [
-      "Arabe",
       "Anglais"
     ],
     "platforms": [
-      "Web",
-      "Android"
+      "Web"
     ],
-    "access": "Gratuit",
+    "access": "Non renseigné",
     "slug": "quran-journey",
     "author": "",
     "level": "",
-    "ai": "Aucune",
+    "ai": "Non évalué",
     "reliability": "Non évalué",
     "selected": false,
     "reunion": [],
@@ -2177,7 +2111,7 @@
     "collections": [],
     "mainUrl": "https://app.quranjourney.co/tabs/inspiration",
     "webUrl": "https://app.quranjourney.co/tabs/inspiration",
-    "androidUrl": "https://play.google.com/store/apps/details?id=app.quranjourney.co",
+    "androidUrl": "",
     "iosUrl": "",
     "localIcon": "assets/resource-icons/r-3c92fdacab.svg"
   },
@@ -2192,7 +2126,6 @@
       "Morphologie",
       "Racines",
       "Recherche",
-      "Iʿrāb",
       "Mot-à-mot"
     ],
     "uses": [
@@ -2210,11 +2143,11 @@
     "platforms": [
       "Web"
     ],
-    "access": "Gratuit",
+    "access": "Non renseigné",
     "slug": "quran-morphology",
     "author": "",
     "level": "",
-    "ai": "Aucune",
+    "ai": "Non évalué",
     "reliability": "Non évalué",
     "selected": false,
     "reunion": [],
@@ -2222,7 +2155,6 @@
       "Coran",
       "Arabe",
       "Racines",
-      "Iʿrāb",
       "Morphologie",
       "lemmes",
       "grammaire des versets",
@@ -2258,7 +2190,8 @@
     "uses": [
       "Lecture personnelle",
       "Mémorisation",
-      "Enseignement"
+      "Enseignement",
+      "Révision"
     ],
     "audience": [
       "Tout public",
@@ -2281,7 +2214,7 @@
     "slug": "quranre",
     "author": "Madrassah Anas Ibn Malik (AIM)",
     "level": "",
-    "ai": "Aucune",
+    "ai": "Non évalué",
     "reliability": "Non évalué",
     "selected": false,
     "keywords": [
@@ -2290,7 +2223,10 @@
       "Muṣḥaf",
       "Audio",
       "Mémorisation",
-      "Quiz"
+      "Quiz",
+      "Révision",
+      "ligne par ligne",
+      "revision.quran.re"
     ],
     "collections": [],
     "mainUrl": "https://quran.re",
@@ -2323,10 +2259,10 @@
     "platforms": [
       "Web"
     ],
-    "access": "Gratuit",
+    "access": "Non renseigné",
     "slug": "quranfan",
     "level": "",
-    "ai": "Aucune",
+    "ai": "Non évalué",
     "reliability": "Non évalué",
     "selected": false,
     "reunion": [],
@@ -2385,7 +2321,7 @@
     "access": "Open source",
     "slug": "quranic-arabic-corpus",
     "level": "",
-    "ai": "Aucune",
+    "ai": "Non évalué",
     "reliability": "Non évalué",
     "selected": false,
     "reunion": [],
@@ -2445,7 +2381,7 @@
     "slug": "quranic-root-dictionary-pdf",
     "author": "StudyQuran.org",
     "level": "",
-    "ai": "Aucune",
+    "ai": "Non évalué",
     "reliability": "Non évalué",
     "selected": false,
     "reunion": [],
@@ -2497,7 +2433,7 @@
     "slug": "quranicaudio",
     "author": "Quran Foundation",
     "level": "",
-    "ai": "Aucune",
+    "ai": "Non évalué",
     "reliability": "Non évalué",
     "selected": false,
     "reunion": [],
@@ -2558,7 +2494,7 @@
     "slug": "quranwbw",
     "author": "Quran WBW",
     "level": "",
-    "ai": "Aucune",
+    "ai": "Non évalué",
     "reliability": "Non évalué",
     "selected": false,
     "reunion": [],
@@ -2587,52 +2523,6 @@
     "androidUrl": "",
     "iosUrl": "",
     "localIcon": "assets/resource-icons/r-b1c82e0bf5.svg"
-  },
-  {
-    "name": "revision.quran.re",
-    "description": "Outil de révision ligne par ligne du muṣḥaf 13 lignes, intégré à l’écosystème quran.re.",
-    "domains": [
-      "Coran"
-    ],
-    "functions": [
-      "Mémorisation",
-      "Révision"
-    ],
-    "uses": [
-      "Mémorisation",
-      "Révision"
-    ],
-    "audience": [
-      "Tout public"
-    ],
-    "languages": [
-      "Français",
-      "Arabe"
-    ],
-    "platforms": [
-      "Web"
-    ],
-    "access": "Gratuit",
-    "reunion": [
-      "Contenu réunionnais"
-    ],
-    "slug": "revisionquranre",
-    "author": "Madrassah Anas Ibn Malik (AIM)",
-    "level": "",
-    "ai": "Aucune",
-    "reliability": "Non évalué",
-    "selected": false,
-    "keywords": [
-      "Coran",
-      "Mémorisation",
-      "Révision"
-    ],
-    "collections": [],
-    "mainUrl": "https://revision.quran.re",
-    "webUrl": "https://revision.quran.re",
-    "androidUrl": "",
-    "iosUrl": "",
-    "localIcon": "assets/resource-icons/r-ae8a433c62.svg"
   },
   {
     "name": "Roots of Quran",
@@ -2664,7 +2554,7 @@
     "slug": "roots-of-quran",
     "author": "",
     "level": "",
-    "ai": "Aucune",
+    "ai": "Non évalué",
     "reliability": "Non évalué",
     "selected": false,
     "reunion": [],
@@ -2722,7 +2612,7 @@
     "slug": "sunnahcom",
     "author": "Sunnah.com",
     "level": "",
-    "ai": "Aucune",
+    "ai": "Non évalué",
     "reliability": "Non évalué",
     "selected": false,
     "reunion": [],
@@ -2787,7 +2677,7 @@
     "access": "Gratuit",
     "slug": "surah-app",
     "level": "",
-    "ai": "Aucune",
+    "ai": "Non évalué",
     "reliability": "Non évalué",
     "selected": false,
     "reunion": [],
@@ -2857,7 +2747,7 @@
     "access": "Gratuit",
     "slug": "tafsirapp",
     "level": "",
-    "ai": "Aucune",
+    "ai": "Non évalué",
     "reliability": "Non évalué",
     "selected": false,
     "reunion": [],
@@ -2921,7 +2811,7 @@
     "slug": "tanzil-root-search",
     "author": "Hamid Zarrabi-Zadeh",
     "level": "",
-    "ai": "Aucune",
+    "ai": "Non évalué",
     "reliability": "Non évalué",
     "selected": false,
     "reunion": [],
@@ -3047,7 +2937,7 @@
     "access": "Gratuit",
     "slug": "turath",
     "level": "",
-    "ai": "Aucune",
+    "ai": "Non évalué",
     "reliability": "Non évalué",
     "selected": false,
     "reunion": [],
@@ -3104,7 +2994,7 @@
     "access": "Open source",
     "slug": "zekr-quran-metadata",
     "level": "",
-    "ai": "Aucune",
+    "ai": "Non évalué",
     "reliability": "Non évalué",
     "selected": false,
     "reunion": [],
@@ -3152,7 +3042,7 @@
     "access": "Gratuit",
     "slug": "ʿilm-us-sarf",
     "level": "",
-    "ai": "Aucune",
+    "ai": "Non évalué",
     "reliability": "Non évalué",
     "selected": false,
     "reunion": [],
