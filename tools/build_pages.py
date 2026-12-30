@@ -86,7 +86,7 @@ def main():
     out = {'data/data.js': f'window.RESOURCE_DATA={dump(rows)};\nwindow.COLLECTION_DATA={dump(cols)};\nwindow.SITE={dump(site)};\n'}
     pages = [('', home()), ('proposer/', proposal()), *map(collection, cols), *map(resource, rows)]
     out.update({p + 'index.html': h for p, h in pages})
-    out['sitemap.xml'] = sitemap(p for p, _ in pages)
+    out['sitemap.xml'] = sitemap(p for p, _ in pages if p != 'proposer/' or site['proposalEndpoint'])
     for slug, target in moved.items():
         if slug in slugs or (target and target + 'index.html' not in out):
             sys.exit(f'Redirection invalide : {slug} vers {target}')
