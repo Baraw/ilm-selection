@@ -11,7 +11,7 @@ ROOT = pathlib.Path(__file__).resolve().parents[1]
 SITE = 'https://ilm.re/selection/'
 BASE = '/selection/'
 SUFFIX = ' — Ressources islamiques'
-VERSION = '5.3'  # seule source : reportée dans les pages et dans sw.js
+VERSION = '5.4'  # seule source : reportée dans les pages et dans sw.js
 e = lambda s: html.escape(str(s or ''), quote=True)
 dump = lambda o: json.dumps(o, ensure_ascii=False)
 
@@ -31,7 +31,7 @@ def resource(r):
     a = '<article class="seo-fallback">' + f'<p><a href="{BASE}">Annuaire</a> → Ressource</p><h1>{e(r["name"])}</h1>'
     if r.get('author'):
         a += f'<p>{e(r["author"])}</p>'
-    a += f'<p>{e(r["description"])}</p><p>'
+    a += ''.join(f'<p>{e(r[k])}</p>' for k in ('description', 'details', 'note') if r.get(k)) + '<p>'
     a += ' · '.join(f'<a href="{e(u)}" rel="noopener">{n}</a>' for n, u in links if u) + '</p>'
     for label, key in (('Domaines', 'domains'), ('Fonctions', 'functions')):
         if r.get(key):

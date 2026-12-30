@@ -1,0 +1,9 @@
+V5.4 — 30 décembre 2026
+- Icônes officielles des applications et des sites sur 62 fiches, hébergées localement. Cinq fiches sans logo exploitable gardent une icône de thème.
+- Deux champs ajoutés aux 67 fiches : « details » (description développée) et « note » (à savoir). L’export Notion les conserve.
+- Accueil : un seul titre, nombre de ressources, raccourcis de domaines sur mobile seulement.
+- Menu : domaines sans fiche masqués, réglages d’affichage accessibles sur mobile.
+- Liste : description complète, prix et langues visibles. Filtres rapides : français, gratuit, Android, iPhone, site.
+- Fiche : informations en tableau, fiabilité en premier, encadré « À savoir ».
+- Tris « Ajout récent » et « Mis à jour » retirés : aucune date dans les données, ils ne triaient rien.
+- La recherche tient compte des descriptions développées.

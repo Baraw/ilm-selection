@@ -22,6 +22,7 @@ try:
     old=json.loads((root/'data/resources.json').read_text(encoding='utf-8'))
 except Exception:
     old=[]
+# localIcon, details et note n'existent pas dans Notion : l'export les conserve.
 # Les slugs publics historiques diffèrent de ceux de Notion : les retrouver par l'adresse principale.
 old_by_url={x['mainUrl']:x for x in old if x.get('mainUrl')}
 def slugify(s):
@@ -37,7 +38,7 @@ while True:
     for pg in data.get('results',[]):
         p=pg['properties']
         name=title(p.get('Nom',{})); known=old_by_url.get(url(p.get('URL principale',{})),{}); slug=known.get('slug') or rich(p.get('Slug',{})) or slugify(name)
-        rows.append({'name':name,'slug':slug,'localIcon':known.get('localIcon',''),'mainUrl':url(p.get('URL principale',{})),'webUrl':url(p.get('URL Web',{})),'androidUrl':url(p.get('URL Android',{})),'iosUrl':url(p.get('URL iOS',{})),'description':rich(p.get('Description courte',{})),'author':rich(p.get('Auteur / organisme',{})),'domains':multi(p.get('Domaines',{})),'functions':multi(p.get('Fonctions',{})),'uses':multi(p.get('Usages',{})),'audience':multi(p.get('Public',{})),'languages':multi(p.get('Langues',{})),'platforms':multi(p.get('Plateformes',{})),'level':sel(p.get('Niveau',{})),'access':sel(p.get('Accès',{})),'ai':sel(p.get('IA',{})),'reliability':sel(p.get('Fiabilité',{})),'selected':bool(p.get('Ma sélection',{}).get('checkbox')),'reunion':multi(p.get('Lien Réunion',{})),'keywords':[x.strip() for x in rich(p.get('Mots-clés',{})).split(',') if x.strip()]})
+        rows.append({'name':name,'slug':slug,'localIcon':known.get('localIcon',''),'details':known.get('details',''),'note':known.get('note',''),'mainUrl':url(p.get('URL principale',{})),'webUrl':url(p.get('URL Web',{})),'androidUrl':url(p.get('URL Android',{})),'iosUrl':url(p.get('URL iOS',{})),'description':rich(p.get('Description courte',{})),'author':rich(p.get('Auteur / organisme',{})),'domains':multi(p.get('Domaines',{})),'functions':multi(p.get('Fonctions',{})),'uses':multi(p.get('Usages',{})),'audience':multi(p.get('Public',{})),'languages':multi(p.get('Langues',{})),'platforms':multi(p.get('Plateformes',{})),'level':sel(p.get('Niveau',{})),'access':sel(p.get('Accès',{})),'ai':sel(p.get('IA',{})),'reliability':sel(p.get('Fiabilité',{})),'selected':bool(p.get('Ma sélection',{}).get('checkbox')),'reunion':multi(p.get('Lien Réunion',{})),'keywords':[x.strip() for x in rich(p.get('Mots-clés',{})).split(',') if x.strip()]})
     if not data.get('has_more'):break
     cursor=data.get('next_cursor')
 (root/'data/resources.json').write_text(json.dumps(rows,ensure_ascii=False,indent=2),encoding='utf-8')

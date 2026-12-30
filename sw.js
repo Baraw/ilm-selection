@@ -1,5 +1,5 @@
 // tools/build_pages.py aligne ce numéro sur celui des pages.
-const VERSION='5.3';
+const VERSION='5.4';
 const PREFIX='ri-selection-';
 const CACHE=PREFIX+'v'+VERSION;
 const BASE='/selection/';
