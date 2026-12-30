@@ -10,3 +10,4 @@ V5.3 — 30 décembre 2026
 - 56 fiches : Organised Quran et revision.quran.re retirées, leurs adresses redirigent.
 - Tags revus avec prudence. « IA : Aucune » devient « Non évalué » quand rien n’a été vérifié.
 - Filtres conservés dans le lien partagé. Option pour exiger toutes les fonctions choisies.
+- 67 fiches : onze ajouts, tous « Non évalué ».

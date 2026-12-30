@@ -3058,5 +3058,521 @@
     "androidUrl": "https://play.google.com/store/apps/details?id=mansoor.bari.sarfapp",
     "iosUrl": "",
     "localIcon": "assets/resource-icons/r-617e4eaa5c.svg"
+  },
+  {
+    "name": "Ayaty — Mutashabihat al-Quran",
+    "description": "Compare les formulations proches à l’aide de fiches illustrées de dawābiṭ. En mode Tasmi, une personne écoute, marque les erreurs et peut partager le bilan.",
+    "author": "Jannaty (Otman Lachkar)",
+    "domains": [
+      "Coran"
+    ],
+    "functions": [
+      "Mutashābihāt",
+      "Révision",
+      "Audio",
+      "Téléchargement"
+    ],
+    "uses": [
+      "Révision"
+    ],
+    "audience": [],
+    "languages": [
+      "Arabe",
+      "Français",
+      "Anglais"
+    ],
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "access": "Gratuit",
+    "slug": "ayaty-mutashabihat",
+    "level": "",
+    "ai": "Non évalué",
+    "reliability": "Non évalué",
+    "selected": false,
+    "reunion": [],
+    "keywords": [
+      "mutashābihāt",
+      "dawābiṭ",
+      "fiches illustrées",
+      "tasmiʿ",
+      "bilan de récitation"
+    ],
+    "collections": [],
+    "mainUrl": "https://www.jannatyapp.com/ayaty/",
+    "webUrl": "",
+    "androidUrl": "https://play.google.com/store/apps/details?gl=FR&hl=fr&id=com.jannaty.ayaty",
+    "iosUrl": "https://apps.apple.com/fr/app/ayaty-mutashabihat-al-quran/id6756410871?platform=ipad",
+    "localIcon": "assets/resource-icons/r-f673f40d0d.svg"
+  },
+  {
+    "name": "Mofassal — Quran Hifz & Review",
+    "description": "Répartir la révision par verset, page, sourate ou juzʾ et consigner les erreurs par séance.",
+    "author": "Abdulrahman Al Shehri",
+    "domains": [
+      "Coran"
+    ],
+    "functions": [
+      "Révision",
+      "Mémorisation"
+    ],
+    "uses": [
+      "Révision"
+    ],
+    "audience": [],
+    "languages": [
+      "Anglais"
+    ],
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "access": "Gratuit",
+    "slug": "mofassal",
+    "level": "",
+    "ai": "Non évalué",
+    "reliability": "Non évalué",
+    "selected": false,
+    "reunion": [],
+    "keywords": [
+      "murajaa",
+      "révision par juz",
+      "planning",
+      "مراجعة",
+      "planning hors ligne",
+      "synchronisation"
+    ],
+    "collections": [],
+    "mainUrl": "https://apps.apple.com/us/app/mofassal-quran-hifz-review/id1584188020",
+    "webUrl": "",
+    "androidUrl": "https://play.google.com/store/apps/details?id=com.mofassal.app",
+    "iosUrl": "https://apps.apple.com/us/app/mofassal-quran-hifz-review/id1584188020",
+    "localIcon": "assets/resource-icons/r-a473479bdc.svg"
+  },
+  {
+    "name": "Munajjam — Itqan",
+    "description": "Produire des repères temporels JSON à partir d’une récitation via Python et FastAPI.",
+    "author": "Itqan Community",
+    "domains": [
+      "Coran"
+    ],
+    "functions": [
+      "API / données",
+      "Audio"
+    ],
+    "uses": [
+      "Développement"
+    ],
+    "audience": [
+      "Développeurs"
+    ],
+    "languages": [
+      "Arabe"
+    ],
+    "platforms": [
+      "GitHub",
+      "API"
+    ],
+    "access": "Open source",
+    "slug": "munajjam-itqan",
+    "level": "",
+    "ai": "Non évalué",
+    "reliability": "Non évalué",
+    "selected": false,
+    "reunion": [],
+    "keywords": [
+      "alignement audio",
+      "timestamps",
+      "synchronisation",
+      "Python"
+    ],
+    "collections": [],
+    "mainUrl": "https://github.com/Itqan-community/Munajjam",
+    "webUrl": "",
+    "androidUrl": "",
+    "iosUrl": "",
+    "localIcon": "assets/resource-icons/r-3ac0cb0c32.svg"
+  },
+  {
+    "name": "CAMeL Tools",
+    "description": "Normaliser et segmenter du texte arabe avec Python pour construire un index de recherche.",
+    "author": "CAMeL Lab — New York University Abu Dhabi",
+    "domains": [
+      "Arabe",
+      "Outils"
+    ],
+    "functions": [
+      "Morphologie",
+      "API / données"
+    ],
+    "uses": [
+      "Développement"
+    ],
+    "audience": [
+      "Développeurs"
+    ],
+    "languages": [
+      "Anglais"
+    ],
+    "platforms": [
+      "GitHub",
+      "Linux",
+      "macOS",
+      "Windows"
+    ],
+    "access": "Open source",
+    "slug": "camel-tools",
+    "level": "",
+    "ai": "Non évalué",
+    "reliability": "Non évalué",
+    "selected": false,
+    "reunion": [],
+    "keywords": [
+      "Python",
+      "NLP",
+      "normalisation",
+      "arabe",
+      "segmentation"
+    ],
+    "collections": [],
+    "mainUrl": "https://github.com/CAMeL-Lab/camel_tools",
+    "webUrl": "",
+    "androidUrl": "",
+    "iosUrl": "",
+    "localIcon": "assets/resource-icons/r-632b1e68db.svg"
+  },
+  {
+    "name": "Quranic Universal Library — QUL",
+    "description": "Télécharger des traductions mot à mot, des mises en page du muṣḥaf et des alignements audio.",
+    "author": "Tarteel",
+    "domains": [
+      "Coran"
+    ],
+    "functions": [
+      "Mot-à-mot",
+      "Téléchargement",
+      "API / données"
+    ],
+    "uses": [
+      "Développement"
+    ],
+    "audience": [
+      "Développeurs"
+    ],
+    "languages": [
+      "Anglais"
+    ],
+    "platforms": [
+      "Web",
+      "GitHub"
+    ],
+    "access": "Gratuit avec compte",
+    "slug": "quranic-universal-library-qul",
+    "level": "",
+    "ai": "Non évalué",
+    "reliability": "Non évalué",
+    "selected": false,
+    "reunion": [],
+    "keywords": [
+      "QUL",
+      "données",
+      "audio synchronisé",
+      "mise en page",
+      "word by word",
+      "mot à mot français",
+      "JSON",
+      "SQLite",
+      "occurrence"
+    ],
+    "collections": [],
+    "mainUrl": "https://qul.tarteel.ai/",
+    "webUrl": "https://qul.tarteel.ai/",
+    "androidUrl": "",
+    "iosUrl": "",
+    "localIcon": "assets/resource-icons/r-c4a02e8934.svg"
+  },
+  {
+    "name": "Murajaa",
+    "description": "Répartir ses sourates sur cinq créneaux quotidiens et noter manuellement les erreurs par mot ou verset.",
+    "author": "MOVIRA",
+    "domains": [
+      "Coran"
+    ],
+    "functions": [
+      "Révision",
+      "Lecture"
+    ],
+    "uses": [
+      "Révision"
+    ],
+    "audience": [],
+    "languages": [
+      "Anglais"
+    ],
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "access": "Gratuit",
+    "slug": "murajaa",
+    "level": "",
+    "ai": "Non évalué",
+    "reliability": "Non évalué",
+    "selected": false,
+    "reunion": [],
+    "keywords": [
+      "murajaah",
+      "planning",
+      "révision cyclique",
+      "suivi des erreurs",
+      "مراجعة",
+      "planning par hizb sur iOS",
+      "planning par juz sur iOS"
+    ],
+    "collections": [],
+    "mainUrl": "https://www.murajaa.org/en",
+    "webUrl": "",
+    "androidUrl": "https://play.google.com/store/apps/details?id=com.murajaa.org",
+    "iosUrl": "https://apps.apple.com/us/app/murajaa/id6759305474",
+    "localIcon": "assets/resource-icons/r-8c07f9abdd.svg"
+  },
+  {
+    "name": "Quran Foundation Content API",
+    "description": "Intégrer des versets, les données par mot et les chemins audio dans une application.",
+    "author": "Quran Foundation",
+    "domains": [
+      "Coran"
+    ],
+    "functions": [
+      "Mot-à-mot",
+      "Audio",
+      "API / données"
+    ],
+    "uses": [
+      "Développement"
+    ],
+    "audience": [
+      "Développeurs"
+    ],
+    "languages": [
+      "Anglais"
+    ],
+    "platforms": [
+      "API",
+      "GitHub"
+    ],
+    "access": "Gratuit avec compte",
+    "slug": "quran-foundation-content-api",
+    "level": "",
+    "ai": "Non évalué",
+    "reliability": "Non évalué",
+    "selected": false,
+    "reunion": [],
+    "keywords": [
+      "SDK",
+      "JavaScript",
+      "OAuth2",
+      "audio mot à mot",
+      "audio par mot",
+      "occurrence",
+      "français"
+    ],
+    "collections": [],
+    "mainUrl": "https://api-docs.quran.foundation/docs/sdk/javascript/verses/",
+    "webUrl": "",
+    "androidUrl": "",
+    "iosUrl": "",
+    "localIcon": "assets/resource-icons/r-7fb7973594.svg"
+  },
+  {
+    "name": "SHAMS — Arabe coranique",
+    "description": "Lire et mémoriser le Coran gratuitement. Étudier les racines et les thèmes avec les cartes de vocabulaire Premium.",
+    "author": "Haris Rouichi",
+    "domains": [
+      "Coran",
+      "Arabe"
+    ],
+    "functions": [
+      "Mémorisation",
+      "Vocabulaire",
+      "Racines"
+    ],
+    "uses": [
+      "Apprentissage",
+      "Mémorisation"
+    ],
+    "audience": [
+      "Débutants",
+      "Étudiants"
+    ],
+    "languages": [
+      "Français",
+      "Arabe"
+    ],
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "access": "Freemium",
+    "slug": "shams-arabe-coranique",
+    "level": "",
+    "ai": "Non évalué",
+    "reliability": "Non évalué",
+    "selected": false,
+    "reunion": [],
+    "keywords": [
+      "apprendre en français",
+      "vocabulaire thématique",
+      "racines",
+      "alphabet",
+      "débutant complet",
+      "intermédiaire"
+    ],
+    "collections": [],
+    "mainUrl": "https://shams-arabe.com/index.html",
+    "webUrl": "",
+    "androidUrl": "https://play.google.com/store/apps/details?id=com.shamsddc90.shams",
+    "iosUrl": "https://apps.apple.com/us/app/shams-arabic-quran/id6505007043",
+    "localIcon": "assets/resource-icons/r-7b4f3f6be6.svg"
+  },
+  {
+    "name": "Institut Imtiyaz — Arabe coranique",
+    "description": "Réviser douze unités avec cartes audio, dictées, conjugaison et répétition espacée.",
+    "author": "Institut Imtiyaz",
+    "domains": [
+      "Coran",
+      "Arabe"
+    ],
+    "functions": [
+      "Vocabulaire",
+      "Conjugaison",
+      "Audio",
+      "Exercices & Quiz"
+    ],
+    "uses": [
+      "Apprentissage"
+    ],
+    "audience": [],
+    "languages": [
+      "Français",
+      "Arabe"
+    ],
+    "platforms": [
+      "PWA",
+      "Web"
+    ],
+    "access": "Gratuit",
+    "slug": "institut-imtiyaz-arabe-coranique",
+    "level": "",
+    "ai": "Non évalué",
+    "reliability": "Non évalué",
+    "selected": false,
+    "reunion": [],
+    "keywords": [
+      "arabe coranique",
+      "dictée",
+      "cartes mémoire",
+      "français",
+      "A1",
+      "application compagnon"
+    ],
+    "collections": [],
+    "mainUrl": "https://institut-imtiyaz.com/application-arabe-coranique/",
+    "webUrl": "https://app.institut-imtiyaz.com/",
+    "androidUrl": "",
+    "iosUrl": "",
+    "localIcon": "assets/resource-icons/r-1d9ca34ed2.svg"
+  },
+  {
+    "name": "Misbar Quran",
+    "description": "Réciter un juzʾ ou une sourate au micro, révéler progressivement les mots et revoir les écarts détectés.",
+    "author": "Mohamad Husami",
+    "domains": [
+      "Coran"
+    ],
+    "functions": [
+      "Mémorisation",
+      "Révision",
+      "Reconnaissance de récitation"
+    ],
+    "uses": [
+      "Mémorisation",
+      "Révision"
+    ],
+    "audience": [],
+    "languages": [
+      "Français",
+      "Anglais",
+      "Arabe"
+    ],
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "access": "Freemium",
+    "slug": "misbar-quran",
+    "level": "",
+    "ai": "Non évalué",
+    "reliability": "Non évalué",
+    "selected": false,
+    "reunion": [],
+    "keywords": [
+      "hifz",
+      "test par juz",
+      "hors ligne annoncé",
+      "suivi vocal",
+      "حفظ القرآن"
+    ],
+    "collections": [],
+    "mainUrl": "https://apps.apple.com/us/app/misbar-quran-hifz-recite/id6822460485",
+    "webUrl": "",
+    "androidUrl": "https://play.google.com/store/apps/details?id=com.intelget.hifz",
+    "iosUrl": "https://apps.apple.com/us/app/misbar-quran-hifz-recite/id6822460485",
+    "localIcon": "assets/resource-icons/r-14c1c0625a.svg"
+  },
+  {
+    "name": "Aswāṭ al-Qurrāʾ — Mutashābihāt",
+    "description": "Application et page Web Mutashabihatul Quran pour repérer et réviser les versets similaires.",
+    "author": "Aswaatul Qurraa",
+    "domains": [
+      "Coran"
+    ],
+    "functions": [
+      "Mutashābihāt",
+      "Révision"
+    ],
+    "uses": [
+      "Mémorisation",
+      "Révision"
+    ],
+    "audience": [],
+    "languages": [
+      "Arabe",
+      "Anglais"
+    ],
+    "platforms": [
+      "Web",
+      "Android",
+      "iOS"
+    ],
+    "access": "Gratuit",
+    "slug": "aswaat-ul-qurraa-mutashabihat",
+    "level": "",
+    "ai": "Non évalué",
+    "reliability": "Non évalué",
+    "selected": false,
+    "reunion": [],
+    "keywords": [
+      "Coran",
+      "Mutashābihāt",
+      "Révision"
+    ],
+    "collections": [],
+    "mainUrl": "https://aswaatulqurraa.com/mutashabihat",
+    "webUrl": "https://aswaatulqurraa.com/mutashabihat",
+    "androidUrl": "https://play.google.com/store/apps/details?id=com.aswaatulqurraa.mutashabihatul_quran",
+    "iosUrl": "https://apps.apple.com/fr/app/mutashabihatul-quran/id6739435929",
+    "localIcon": "assets/resource-icons/r-8dc08f3d32.svg"
   }
 ]

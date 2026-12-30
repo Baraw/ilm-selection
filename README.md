@@ -1,6 +1,6 @@
 # ILM Sélection
 
-Annuaire statique de ressources islamiques. Cette édition comprend 58 fiches et les données de recherche dans data/resources.json et data/data.js.
+Annuaire statique de ressources islamiques. Cette édition comprend 67 fiches et les données de recherche dans data/resources.json et data/data.js.
 
 ## Lancer en local
 
